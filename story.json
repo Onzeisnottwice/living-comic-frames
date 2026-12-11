@@ -1,0 +1,65 @@
+{
+  "series": "LivingComic",
+  "instagram": {
+    "username": "living_comic",
+    "ig_user_id": "17841416361304891",
+    "api_base": "https://graph.facebook.com/v22.0",
+    "token_env": "INSTAGRAM_ACCESS_TOKEN"
+  },
+  "github": {
+    "repo": "Onzeisnottwice/living-comic-frames",
+    "branch": "main",
+    "token_env": "GITHUB_FRAMES_TOKEN"
+  },
+  "style": {
+    "art_style": "Warm, richly detailed modern comic-book illustration with crisp black ink outlines, expressive faces, natural daylight, and cinematic 16:9 composition (1280x720 RGB JPEG).",
+    "caption_box": "Cream rectangular narrative caption box in the top-left corner with crisp black ink border and neat comic lettering."
+  },
+  "moderation_rules": [
+    "Keep the story warm, witty, charming, and PG-rated.",
+    "Filter out spam, bots, profanity, hate speech, explicit content, or off-tone trolling.",
+    "When clean reader comments suggest fun story directions, blend the best one naturally into the next frame and credit the community in the Instagram caption."
+  ],
+  "characters": {
+    "Emma": {
+      "appearance": "Young woman with red-brown hair in a messy bun, sunglasses pushed up on her head, light freckles.",
+      "outfit": "Chunky maroon knit scarf, teal jacket, brown leather/canvas backpack with rolled architectural blueprints and a building sketchbook sticking out.",
+      "drink": "White hot coffee cup labeled 'Emma ♡'."
+    },
+    "Noah": {
+      "appearance": "Young man with curly dark brown hair, sunglasses pushed up on his head, light stubble.",
+      "outfit": "Mustard-yellow utility jacket over a dark t-shirt, thin gold chain, vintage silver camera on a strap.",
+      "drink": "Iced caramel coffee cup labeled 'Noah :)'."
+    }
+  },
+  "scheduled_beats": [],
+  "current_frame": 3,
+  "frames": [
+    {
+      "frame": 1,
+      "local_path": "/workspace/living-comic/frames/frame-01.jpg",
+      "ig_media_id": "17919871446473398",
+      "permalink": "https://www.instagram.com/p/DgzT4HwO_Wm/",
+      "caption_box": "Monday. Late again. Nothing unusual. Yet.",
+      "summary": "Inside a bustling cafe, Emma and Noah accidentally grab each other's coffee cups."
+    },
+    {
+      "frame": 2,
+      "local_path": "/workspace/living-comic/frames/frame-02.jpg",
+      "github_path": "frames/frame-02.jpg",
+      "ig_media_id": "17922488766519672",
+      "permalink": "https://www.instagram.com/p/Dgz9_gFjEfw/",
+      "caption_box": "First sip. Wrong drink. Right moment?",
+      "summary": "Outside the sunny cafe, Emma and Noah take their first sips and realize they swapped cups."
+    },
+    {
+      "frame": 3,
+      "local_path": "/workspace/living-comic/frames/frame-03.jpg",
+      "github_path": "frames/frame-03.jpg",
+      "ig_media_id": "18044672354890691",
+      "permalink": "https://www.instagram.com/p/Dgz-oRnDM7n/",
+      "caption_box": "Trade back. Stay a minute. Suddenly Monday wasn't late anymore.",
+      "summary": "Laughing on the sunny sidewalk outside the cafe, Emma and Noah hold out their cups to swap back as a sketch sheet flutters in the breeze between them."
+    }
+  ]
+}
