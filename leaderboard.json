@@ -5,26 +5,28 @@
     "max_comment_vote_per_frame": 1,
     "friend_tag_points": 2,
     "max_friend_tags_per_frame": 2,
-    "winning_idea_points": 5
+    "winning_idea_points": 5,
+    "points_model": "spendable_balance",
+    "note": "Earned points add to both balance and lifetime_points. Redeeming a reward subtracts its cost from balance while keeping lifetime_points intact."
   },
   "reward_tiers": [
     {
-      "points": 10,
       "id": "background_cameo",
       "name": "Background Cameo",
-      "description": "Your handle or a custom detail (café sign, book title, coffee cup) hidden in an upcoming frame."
+      "description": "Your handle or a custom detail (caf\u00e9 sign, book title, coffee cup) hidden in an upcoming frame.",
+      "cost": 10
     },
     {
-      "points": 20,
       "id": "directors_twist",
       "name": "Director's Twist",
-      "description": "You choose one plot twist or new location for an upcoming frame."
+      "description": "You choose one plot twist or new location for an upcoming frame.",
+      "cost": 20
     },
     {
-      "points": 35,
       "id": "new_character",
       "name": "Create a New Character",
-      "description": "You invent a new recurring character (name, look, role) who joins Emma and Noah's story."
+      "description": "You invent a new recurring character (name, look, role) who joins Emma and Noah's story.",
+      "cost": 35
     }
   ],
   "processed_comment_ids": [
@@ -32,8 +34,6 @@
   ],
   "users": {
     "jitseschaafsma": {
-      "points": 6,
-      "unlocked_rewards": [],
       "history": [
         {
           "frame": 4,
@@ -46,7 +46,10 @@
           "reason": "winning idea shaped Frame 5 (+5)",
           "points": 5
         }
-      ]
+      ],
+      "balance": 6,
+      "lifetime_points": 6,
+      "redeemed_rewards": []
     }
   }
 }
