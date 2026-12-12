@@ -34,7 +34,7 @@
     }
   },
   "scheduled_beats": [],
-  "current_frame": 3,
+  "current_frame": 4,
   "frames": [
     {
       "frame": 1,
@@ -61,6 +61,15 @@
       "permalink": "https://www.instagram.com/p/Dgz-oRnDM7n/",
       "caption_box": "Trade back. Stay a minute. Suddenly Monday wasn't late anymore.",
       "summary": "Laughing on the sunny sidewalk outside the cafe, Emma and Noah hold out their cups to swap back as a sketch sheet flutters in the breeze between them."
+    },
+    {
+      "frame": 4,
+      "local_path": "/workspace/living-comic/frames/frame-04.jpg",
+      "github_path": "frames/frame-04.jpg",
+      "ig_media_id": "18027602498947174",
+      "permalink": "https://www.instagram.com/p/Dg2SurYDGmF/",
+      "caption_box": "Nice catch. Nicer sketch.",
+      "summary": "On the sunny sidewalk outside the cafe, Noah snatches Emma's runaway sketch sheet out of the air and admires her pencil drawing of the cafe facade, while a blushing Emma reaches to take it back, both holding their correct coffees."
     }
   ]
 }
