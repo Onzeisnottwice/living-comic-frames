@@ -34,7 +34,7 @@
     }
   },
   "scheduled_beats": [],
-  "current_frame": 4,
+  "current_frame": 5,
   "frames": [
     {
       "frame": 1,
@@ -70,6 +70,16 @@
       "permalink": "https://www.instagram.com/p/Dg2SurYDGmF/",
       "caption_box": "Nice catch. Nicer sketch.",
       "summary": "On the sunny sidewalk outside the cafe, Noah snatches Emma's runaway sketch sheet out of the air and admires her pencil drawing of the cafe facade, while a blushing Emma reaches to take it back, both holding their correct coffees."
+    },
+    {
+      "frame": 5,
+      "local_path": "/workspace/living-comic/frames/frame-05.jpg",
+      "github_path": "frames/frame-05.jpg",
+      "ig_media_id": "18082303088726030",
+      "permalink": "https://www.instagram.com/p/Dg2wJjSjHMM/",
+      "caption_box": "Come find the real building? I'll bring the camera.",
+      "summary": "Still on the sunny sidewalk, Noah holds Emma's sketch and his vintage camera and invites her to come find the real building and photograph it (idea from @jitseschaafsma); a surprised, blushing Emma smiles and holds her 'Emma ♡' coffee.",
+      "community_credit": "@jitseschaafsma"
     }
   ]
 }
