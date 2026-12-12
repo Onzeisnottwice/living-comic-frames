@@ -1,0 +1,32 @@
+{
+  "series": "LivingComic",
+  "rules": {
+    "comment_vote_points": 1,
+    "max_comment_vote_per_frame": 1,
+    "friend_tag_points": 2,
+    "max_friend_tags_per_frame": 2,
+    "winning_idea_points": 5
+  },
+  "reward_tiers": [
+    {
+      "points": 10,
+      "id": "background_cameo",
+      "name": "Background Cameo",
+      "description": "Your handle or a custom detail (café sign, book title, coffee cup) hidden in an upcoming frame."
+    },
+    {
+      "points": 20,
+      "id": "directors_twist",
+      "name": "Director's Twist",
+      "description": "You choose one plot twist or new location for an upcoming frame."
+    },
+    {
+      "points": 35,
+      "id": "new_character",
+      "name": "Create a New Character",
+      "description": "You invent a new recurring character (name, look, role) who joins Emma and Noah's story."
+    }
+  ],
+  "processed_comment_ids": [],
+  "users": {}
+}
