@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LivingComic — a daily interactive comic on Instagram</title>
+<meta name="description" content="A daily interactive comic on Instagram — your comments decide tomorrow's frame. Read from Frame 1 and see the live Story Points leaderboard.">
+<meta property="og:title" content="LivingComic — your comments decide tomorrow's frame">
+<meta property="og:description" content="A daily interactive comic on Instagram. Read from Frame 1, comment, earn Story Points.">
+<meta property="og:image" content="./extras/profile-pic.jpg">
+<link rel="icon" href="./extras/profile-pic.jpg">
+<style>
+:root{--cream:#fff6e0;--paper:#fffdf5;--ink:#1d1a16;--mustard:#f2b632;--teal:#1f8a8a;--maroon:#7a2434;--soft:#f6e6bd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.5 "Trebuchet MS",system-ui,-apple-system,"Segoe UI",sans-serif;background-image:radial-gradient(rgba(29,26,22,.07) 1.2px,transparent 1.2px);background-size:18px 18px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:"Comic Sans MS","Chalkboard SE","Marker Felt",system-ui,sans-serif;line-height:1.15;margin:0}
+section{padding:34px 0 8px}
+h2{font-size:1.7rem;margin-bottom:6px}
+.sub{margin:0 0 18px;color:#5a5144}
+.box{background:var(--paper);border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink)}
+.hero{padding:34px 0 10px;text-align:center}
+.avatar{width:112px;height:112px;border-radius:50%;border:4px solid var(--ink);box-shadow:4px 4px 0 var(--ink);object-fit:cover;background:var(--soft)}
+.hero h1{font-size:clamp(2.3rem,9vw,3.6rem);margin:14px 0 6px;letter-spacing:.5px}
+.hero h1 span{color:var(--teal)}
+.pitch{font-size:1.2rem;max-width:560px;margin:0 auto 20px}
+.btn{display:inline-block;background:var(--mustard);color:var(--ink);text-decoration:none;font-weight:700;border:3px solid var(--ink);border-radius:999px;padding:14px 26px;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:hover,.btn:focus{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.small{padding:8px 16px;font-size:.95rem;background:var(--teal);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.link2{display:block;margin-top:14px;color:var(--teal);font-weight:700}
+.steps{display:grid;gap:14px;grid-template-columns:1fr;counter-reset:s}
+@media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{padding:16px 16px 18px;position:relative}
+.step .n{position:absolute;top:-16px;left:14px;width:34px;height:34px;border-radius:50%;background:var(--mustard);border:3px solid var(--ink);font:700 1.1rem "Comic Sans MS",system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
+.step h3{margin:10px 0 4px;font-size:1.15rem}
+.step p{margin:0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 12px;text-align:left;border-bottom:2px dashed rgba(29,26,22,.25);vertical-align:top}
+th{font-family:"Comic Sans MS",system-ui,sans-serif;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+.pts{font-weight:800;color:var(--teal);white-space:nowrap}
+.tablewrap{overflow-x:auto;margin-bottom:16px}
+.callout{padding:14px 16px;background:var(--soft);border:3px dashed var(--ink);border-radius:14px;margin-top:14px}
+code{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:1px 6px;font-size:.92em}
+.board{padding:6px 0;overflow-x:auto}
+.board td.r{font-weight:800;font-size:1.1rem;width:48px}
+.num{font-weight:800;text-align:center}
+.tag{display:inline-block;background:var(--mustard);border:2px solid var(--ink);border-radius:999px;padding:0 9px;font-size:.82rem;margin:2px 3px 2px 0}
+.next{display:block;font-size:.88rem;color:#5a5144}
+.bar{height:8px;border-radius:99px;background:#eadfc0;border:2px solid var(--ink);margin-top:4px;overflow:hidden;max-width:240px}
+.bar i{display:block;height:100%;background:var(--teal)}
+.msg{padding:18px;text-align:center}
+.frames{display:grid;gap:26px}
+.frame{overflow:hidden}
+.frame img{display:block;width:100%;height:auto;background:var(--soft);border-bottom:3px solid var(--ink)}
+.frame .body{padding:14px 16px 18px}
+.fn{display:inline-block;background:var(--ink);color:var(--cream);border-radius:8px;padding:2px 10px;font-weight:700;font-size:.9rem}
+.quote{font-family:"Comic Sans MS","Chalkboard SE",system-ui,sans-serif;font-size:1.15rem;margin:10px 0 6px}
+.sum{margin:0 0 8px;color:#4a4235}
+.credit{margin:0 0 12px;font-weight:700;color:var(--maroon)}
+.latest{background:var(--maroon);color:#fff;border-radius:8px;padding:2px 10px;font-size:.85rem;font-weight:700;margin-left:6px}
+footer{text-align:center;padding:36px 18px 48px;color:#5a5144;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <img class="avatar" src="./extras/profile-pic.jpg" alt="Emma and Noah, the stars of LivingComic">
+  <h1>Living<span>Comic</span></h1>
+  <p class="pitch">A daily interactive comic on Instagram — your comments decide tomorrow's frame.</p>
+  <a class="btn" href="https://www.instagram.com/living_comic/" target="_blank" rel="noopener">Follow &amp; Vote on @living_comic</a>
+  <a class="link2" href="#read">Or start reading from Frame 1 ↓</a>
+</header>
+
+<main class="wrap">
+  <section id="how">
+    <h2>How it works</h2>
+    <p class="sub">Emma and Noah accidentally swapped coffees. What happens next is up to you.</p>
+    <div class="steps" style="margin-top:22px">
+      <div class="box step"><span class="n">1</span><h3>Read today's frame</h3><p>A new frame of the story lands on Instagram every day.</p></div>
+      <div class="box step"><span class="n">2</span><h3>Comment A, B, or your own twist</h3><p>Every caption ends with a choice. Vote or invent something new!</p></div>
+      <div class="box step"><span class="n">3</span><h3>Earn Story Points &amp; shape the story</h3><p>The best idea becomes tomorrow's frame — with your name in the credits.</p></div>
+    </div>
+  </section>
+
+  <section id="points">
+    <h2>Story Points</h2>
+    <p class="sub">Points go into a <strong>spendable balance</strong>. Spend them on rewards — your lifetime points still count for the leaderboard.</p>
+    <div class="box tablewrap">
+      <table>
+        <thead><tr><th>Earn</th><th>For</th></tr></thead>
+        <tbody>
+          <tr><td class="pts">+1 pt</td><td>Comment or vote <small>(max 1 per frame)</small></td></tr>
+          <tr><td class="pts">+2 pts</td><td>Tag a friend <small>(max 2 per frame)</small></td></tr>
+          <tr><td class="pts">+5 pts</td><td>Your idea shapes the next frame</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box tablewrap">
+      <table>
+        <thead><tr><th>Spend</th><th>Reward <small>(subtracted from your balance)</small></th></tr></thead>
+        <tbody id="rewards">
+          <tr><td class="pts">10 pts</td><td><strong>Background Cameo</strong><br>Your handle or a custom detail hidden in an upcoming frame.</td></tr>
+          <tr><td class="pts">20 pts</td><td><strong>Director's Twist</strong><br>You choose one plot twist or new location for an upcoming frame.</td></tr>
+          <tr><td class="pts">35 pts</td><td><strong>Create a New Character</strong><br>Invent a new recurring character who joins Emma and Noah.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">🎟️ <strong>Have enough points?</strong> Comment <code>REDEEM: [Reward Name] — [your idea]</code> on the latest Instagram post!</div>
+  </section>
+
+  <section id="leaderboard">
+    <h2>Live Story Points Leaderboard</h2>
+    <p class="sub">Ranked by lifetime points. Updates automatically as new frames go up.</p>
+    <div class="box board" id="board"><p class="msg">Loading the leaderboard…</p></div>
+  </section>
+
+  <section id="read">
+    <h2>Read from Frame 1</h2>
+    <p class="sub">Catch up from the very beginning, then jump to Instagram to comment on the newest frame.</p>
+    <div class="frames" id="frames"><div class="box msg">Loading the story…</div></div>
+  </section>
+</main>
+
+<footer>Made with ☕ by LivingComic · <a href="https://www.instagram.com/living_comic/" target="_blank" rel="noopener">@living_comic</a></footer>
+
+<script>
+(function(){
+  var IG="https://www.instagram.com/living_comic/";
+  var TIERS=[{name:"Background Cameo",cost:10},{name:"Director's Twist",cost:20},{name:"Create a New Character",cost:35}];
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+  function load(u){return fetch(u+"?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.json();});}
+  function pad(n){return (n<10?"0":"")+n;}
+
+  function renderRewards(lb){
+    if(!lb||!lb.reward_tiers||!lb.reward_tiers.length)return;
+    TIERS=lb.reward_tiers.map(function(t){return {name:t.name,cost:t.cost};});
+    var tb=document.getElementById("rewards");tb.textContent="";
+    lb.reward_tiers.forEach(function(t){
+      var tr=el("tr"),a=el("td","pts",t.cost+" pts"),b=el("td");
+      b.appendChild(el("strong",null,t.name));
+      if(t.description){b.appendChild(el("br"));b.appendChild(document.createTextNode(t.description));}
+      tr.appendChild(a);tr.appendChild(b);tb.appendChild(tr);
+    });
+  }
+
+  function nextNote(balance){
+    var wrap=el("span","next");
+    var tiers=TIERS.slice().sort(function(a,b){return a.cost-b.cost;});
+    var affordable=tiers.filter(function(t){return balance>=t.cost;});
+    var upcoming=tiers.filter(function(t){return balance<t.cost;})[0];
+    if(affordable.length){
+      var best=affordable[affordable.length-1];
+      wrap.textContent="🎉 Ready to redeem: "+best.name+(upcoming?" · "+(upcoming.cost-balance)+" more for "+upcoming.name:"");
+    }else if(upcoming){
+      wrap.textContent=(upcoming.cost-balance)+" pt"+(upcoming.cost-balance===1?"":"s")+" to "+upcoming.name;
+      var bar=el("div","bar"),i=el("i");i.style.width=Math.max(4,Math.round(balance/upcoming.cost*100))+"%";bar.appendChild(i);wrap.appendChild(bar);
+    }
+    return wrap;
+  }
+
+  function renderBoard(lb){
+    var box=document.getElementById("board");box.textContent="";
+    var users=Object.keys((lb&&lb.users)||{}).map(function(k){var u=lb.users[k];return {name:k,balance:u.balance||0,life:u.lifetime_points||0,red:u.redeemed_rewards||[]};});
+    if(!users.length){box.appendChild(el("p","msg","No points yet — be the first to comment on the latest frame!"));return;}
+    users.sort(function(a,b){return b.life-a.life||b.balance-a.balance||a.name.localeCompare(b.name);});
+    var t=el("table"),th=el("thead"),hr=el("tr");
+    ["#","Reader","Spendable balance","Lifetime points","Rewards redeemed"].forEach(function(h){hr.appendChild(el("th",null,h));});
+    th.appendChild(hr);t.appendChild(th);
+    var tb=el("tbody");
+    users.forEach(function(u,i){
+      var tr=el("tr");
+      tr.appendChild(el("td","r",i===0?"🥇":i===1?"🥈":i===2?"🥉":String(i+1)));
+      var who=el("td"),a=el("a",null,"@"+u.name);a.href="https://www.instagram.com/"+encodeURIComponent(u.name)+"/";a.target="_blank";a.rel="noopener";
+      who.appendChild(a);who.appendChild(nextNote(u.balance));tr.appendChild(who);
+      tr.appendChild(el("td","num",String(u.balance)));
+      tr.appendChild(el("td","num",String(u.life)));
+      var rw=el("td");
+      if(!u.red.length)rw.textContent="—";
+      u.red.forEach(function(r){rw.appendChild(el("span","tag",typeof r==="string"?r:(r.name||r.reward||r.id||"Reward")));});
+      tr.appendChild(rw);tb.appendChild(tr);
+    });
+    t.appendChild(tb);box.appendChild(t);
+  }
+
+  function renderFrames(story){
+    var host=document.getElementById("frames");host.textContent="";
+    var fr=(story&&story.frames||[]).slice().sort(function(a,b){return a.frame-b.frame;});
+    if(!fr.length){host.appendChild(el("div","box msg","Frame 1 is coming soon!"));return;}
+    fr.forEach(function(f,i){
+      var card=el("article","box frame");card.id="frame-"+f.frame;
+      var img=el("img");img.src="./frames/frame-"+pad(f.frame)+".jpg";img.alt="Frame "+f.frame+": "+(f.summary||"");img.loading=i<2?"eager":"lazy";card.appendChild(img);
+      var body=el("div","body"),head=el("div");head.appendChild(el("span","fn","Frame "+f.frame));
+      if(i===fr.length-1)head.appendChild(el("span","latest","LATEST"));
+      body.appendChild(head);
+      if(f.caption_box)body.appendChild(el("p","quote","“"+f.caption_box+"”"));
+      if(f.summary)body.appendChild(el("p","sum",f.summary));
+      if(f.community_credit)body.appendChild(el("p","credit","💡 Idea by "+f.community_credit));
+      var a=el("a","btn small","View & Comment on Instagram");a.href=f.permalink||IG;a.target="_blank";a.rel="noopener";body.appendChild(a);
+      card.appendChild(body);host.appendChild(card);
+    });
+  }
+
+  load("./leaderboard.json").then(function(lb){renderRewards(lb);renderBoard(lb);}).catch(function(){
+    var b=document.getElementById("board");b.textContent="";b.appendChild(el("p","msg","The leaderboard is taking a coffee break — try again in a minute."));
+  });
+  load("./story.json").then(renderFrames).catch(function(){
+    var h=document.getElementById("frames");h.textContent="";h.appendChild(el("div","box msg","The story is taking a coffee break — find every frame on Instagram instead."));
+  });
+})();
+</script>
+</body>
+</html>
