@@ -12,8 +12,9 @@
     "token_env": "GITHUB_FRAMES_TOKEN"
   },
   "style": {
-    "art_style": "Warm, richly detailed modern comic-book illustration with crisp black ink outlines, expressive faces, natural daylight, and cinematic 16:9 composition (1280x720 RGB JPEG).",
-    "caption_box": "Cream rectangular narrative caption box in the top-left corner with crisp black ink border and neat comic lettering."
+    "art_style": "Warm, richly detailed modern comic-book illustration with crisp black ink outlines, expressive faces, natural daylight, and mobile-optimized vertical 4:5 portrait composition (1080x1350 RGB JPEG).",
+    "caption_box": "Cream rectangular narrative caption box in the top-left corner with crisp black ink border and neat comic lettering.",
+    "caption_prompt_style": "End every Instagram caption with a punchy A / B / your-own-twist reader choice so followers have a fun, concrete question to comment on for the next frame, plus 5-8 focused hashtags (#LivingComic #InteractiveComic #WebComic #DailyComic #ComicStrip #RomCom)."
   },
   "moderation_rules": [
     "Keep the story warm, witty, charming, and PG-rated.",
