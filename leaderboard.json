@@ -27,6 +27,26 @@
       "description": "You invent a new recurring character (name, look, role) who joins Emma and Noah's story."
     }
   ],
-  "processed_comment_ids": [],
-  "users": {}
+  "processed_comment_ids": [
+    "17905759401681746"
+  ],
+  "users": {
+    "jitseschaafsma": {
+      "points": 6,
+      "unlocked_rewards": [],
+      "history": [
+        {
+          "frame": 4,
+          "comment_id": "17905759401681746",
+          "reason": "comment (+1)",
+          "points": 1
+        },
+        {
+          "frame": 5,
+          "reason": "winning idea shaped Frame 5 (+5)",
+          "points": 5
+        }
+      ]
+    }
+  }
 }
