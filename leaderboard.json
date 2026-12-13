@@ -13,7 +13,7 @@
     {
       "id": "background_cameo",
       "name": "Background Cameo",
-      "description": "Your handle or a custom detail (caf\u00e9 sign, book title, coffee cup) hidden in an upcoming frame.",
+      "description": "Your handle or a custom detail (café sign, book title, coffee cup) hidden in an upcoming frame.",
       "cost": 10
     },
     {
@@ -30,7 +30,10 @@
     }
   ],
   "processed_comment_ids": [
-    "17905759401681746"
+    "17905759401681746",
+    "17950222239364059",
+    "18450472777183441",
+    "17916586146578478"
   ],
   "users": {
     "jitseschaafsma": {
@@ -44,6 +47,50 @@
         {
           "frame": 5,
           "reason": "winning idea shaped Frame 5 (+5)",
+          "points": 5
+        }
+      ],
+      "balance": 6,
+      "lifetime_points": 6,
+      "redeemed_rewards": []
+    },
+    "tombr_98": {
+      "history": [
+        {
+          "frame": 5,
+          "comment_id": "17950222239364059",
+          "reason": "comment/vote B (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "srushti_0311": {
+      "history": [
+        {
+          "frame": 5,
+          "comment_id": "18450472777183441",
+          "reason": "comment/vote B (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "floorrowannieuwland": {
+      "history": [
+        {
+          "frame": 5,
+          "comment_id": "17916586146578478",
+          "reason": "comment (+1)",
+          "points": 1
+        },
+        {
+          "frame": 6,
+          "reason": "winning idea shaped Frame 6 (+5)",
           "points": 5
         }
       ],
