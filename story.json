@@ -25,7 +25,7 @@
     "Emma": {
       "appearance": "Young woman with red-brown hair in a messy bun, sunglasses pushed up on her head, light freckles.",
       "outfit": "Chunky maroon knit scarf, teal jacket, brown leather/canvas backpack with rolled architectural blueprints and a building sketchbook sticking out.",
-      "drink": "White hot coffee cup labeled 'Emma \u2661'."
+      "drink": "White hot coffee cup labeled 'Emma ♡'."
     },
     "Noah": {
       "appearance": "Young man with curly dark brown hair, sunglasses pushed up on his head, light stubble.",
@@ -42,15 +42,15 @@
     {
       "frame": 9,
       "title": "The Caretaker's Hint",
-      "beat": "While photographing the building, an elderly local or caretaker asks what they are up to, recognizes the style of Emma's sketch, and mentions that the architect still works inside\u2014prompting Emma and Noah to exchange a surprised look."
+      "beat": "While photographing the building, an elderly local or caretaker asks what they are up to, recognizes the style of Emma's sketch, and mentions that the architect still works inside—prompting Emma and Noah to exchange a surprised look."
     },
     {
       "frame": 12,
       "title": "The Mentor Reveal",
-      "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the caf\u00e9 sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
+      "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
     }
   ],
-  "current_frame": 5,
+  "current_frame": 6,
   "frames": [
     {
       "frame": 1,
@@ -94,8 +94,18 @@
       "ig_media_id": "18082303088726030",
       "permalink": "https://www.instagram.com/p/Dg2wJjSjHMM/",
       "caption_box": "Come find the real building? I'll bring the camera.",
-      "summary": "Still on the sunny sidewalk, Noah holds Emma's sketch and his vintage camera and invites her to come find the real building and photograph it (idea from @jitseschaafsma); a surprised, blushing Emma smiles and holds her 'Emma \u2661' coffee.",
+      "summary": "Still on the sunny sidewalk, Noah holds Emma's sketch and his vintage camera and invites her to come find the real building and photograph it (idea from @jitseschaafsma); a surprised, blushing Emma smiles and holds her 'Emma ♡' coffee.",
       "community_credit": "@jitseschaafsma"
+    },
+    {
+      "frame": 6,
+      "local_path": "/workspace/living-comic/frames/frame-06.jpg",
+      "github_path": "frames/frame-06.jpg",
+      "ig_media_id": "18122453975131501",
+      "permalink": "https://www.instagram.com/p/Dg42yyxjIEB/",
+      "caption_box": "Yes. But I pick the route.",
+      "summary": "Emma says yes and leads the way on her own route, pointing ahead with her sketch and 'Emma ♡' coffee as she and Noah (camera around his neck, 'Noah :)' iced coffee) cross an ivy-covered cobblestone courtyard with a fountain and stone archway (idea from @floorrowannieuwland; readers voted B: Emma picks the route).",
+      "community_credit": "@floorrowannieuwland"
     }
   ],
   "frame_number_badge": "Include a small, bold cream-and-ink comic badge showing the frame number (e.g. '#6') in the top-right corner of every frame starting from Frame 6."
