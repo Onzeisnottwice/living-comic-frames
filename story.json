@@ -50,7 +50,7 @@
       "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
     }
   ],
-  "current_frame": 7,
+  "current_frame": 8,
   "frames": [
     {
       "frame": 1,
@@ -116,6 +116,28 @@
       "caption_box": "Found it. But Noah got here first?",
       "summary": "At a colorful flower market, a nearly-discouraged Emma is comforted by Noah (hand on her shoulder; idea from @srushti_0311) as they find the real building from her sketch rising behind the flower stalls; Noah holds up an older photo of the exact same building, surprising Emma (scheduled beat 'Finding the Real Building'; readers voted A: flower market).",
       "community_credit": "@srushti_0311"
+    },
+    {
+      "frame": 8,
+      "local_path": "/workspace/living-comic/frames/frame-08.jpg",
+      "github_path": "frames/frame-08.jpg",
+      "ig_media_id": "18232127662332213",
+      "permalink": "https://www.instagram.com/p/Dg-Ac1ll-58/",
+      "caption_box": "I've been here before. This building made me a photographer.",
+      "summary": "Still at the flower market in front of the real building, a sheepish Noah (rubbing the back of his neck, camera around his neck) confesses he's been here before: five years ago this building is what made him become a photographer. Emma, holding her sketch and 'Emma ♡' coffee, looks at him with surprised curiosity (readers voted A 3-2: Noah confesses he's been here before, and why).",
+      "community_credit": "@famkeschaafsmaterburg, @floorrowannieuwland, @_aayush74_ (voted A)",
+      "shoutout_usernames": [
+        "famkeschaafsmaterburg",
+        "floorrowannieuwland",
+        "_aayush74_"
+      ],
+      "reader_prompt": {
+        "A": "Emma opens her sketchbook. She's drawn this building before too",
+        "B": "A stranger at the front door asks what they're up to",
+        "C": "Your own twist"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 8
     }
   ],
   "frame_number_badge": "Include a small, bold cream-and-ink comic badge showing the frame number (e.g. '#6') in the top-right corner of every frame starting from Frame 6."
