@@ -35,7 +35,12 @@
     "18450472777183441",
     "17916586146578478",
     "17924580312243245",
-    "18656603080037159"
+    "18656603080037159",
+    "17971924455216814",
+    "18104722796418565",
+    "17997187155070211",
+    "18049643597837533",
+    "18258225103312275"
   ],
   "users": {
     "jitseschaafsma": {
@@ -69,10 +74,16 @@
           "comment_id": "17950222239364059",
           "reason": "comment/vote B (+1)",
           "points": 1
+        },
+        {
+          "frame": 7,
+          "comment_id": "17997187155070211",
+          "reason": "comment/vote B on Frame 7 (+1)",
+          "points": 1
         }
       ],
-      "balance": 1,
-      "lifetime_points": 1,
+      "balance": 2,
+      "lifetime_points": 2,
       "redeemed_rewards": []
     },
     "srushti_0311": {
@@ -93,10 +104,16 @@
           "frame": 7,
           "reason": "winning idea shaped Frame 7 (+5)",
           "points": 5
+        },
+        {
+          "frame": 7,
+          "comment_id": "18049643597837533",
+          "reason": "comment/vote B on Frame 7 (+1)",
+          "points": 1
         }
       ],
-      "balance": 7,
-      "lifetime_points": 7,
+      "balance": 8,
+      "lifetime_points": 8,
       "redeemed_rewards": []
     },
     "floorrowannieuwland": {
@@ -111,10 +128,42 @@
           "frame": 6,
           "reason": "winning idea shaped Frame 6 (+5)",
           "points": 5
+        },
+        {
+          "frame": 7,
+          "comment_id": "18104722796418565",
+          "reason": "comment/vote A on Frame 7 (+1)",
+          "points": 1
         }
       ],
-      "balance": 6,
-      "lifetime_points": 6,
+      "balance": 7,
+      "lifetime_points": 7,
+      "redeemed_rewards": []
+    },
+    "famkeschaafsmaterburg": {
+      "history": [
+        {
+          "frame": 7,
+          "comment_id": "17971924455216814",
+          "reason": "comment/vote A on Frame 7 (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "_aayush74_": {
+      "history": [
+        {
+          "frame": 7,
+          "comment_id": "18258225103312275",
+          "reason": "comment/vote A on Frame 7 (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
       "redeemed_rewards": []
     }
   }
