@@ -40,7 +40,10 @@
     "18104722796418565",
     "17997187155070211",
     "18049643597837533",
-    "18258225103312275"
+    "18258225103312275",
+    "18034536815692955",
+    "18133989241970999",
+    "18143550229730493"
   ],
   "users": {
     "jitseschaafsma": {
@@ -80,10 +83,16 @@
           "comment_id": "17997187155070211",
           "reason": "comment/vote B on Frame 7 (+1)",
           "points": 1
+        },
+        {
+          "frame": 8,
+          "comment_id": "18143550229730493",
+          "reason": "comment/vote B on Frame 8 (+1)",
+          "points": 1
         }
       ],
-      "balance": 2,
-      "lifetime_points": 2,
+      "balance": 3,
+      "lifetime_points": 3,
       "redeemed_rewards": []
     },
     "srushti_0311": {
@@ -134,10 +143,16 @@
           "comment_id": "18104722796418565",
           "reason": "comment/vote A on Frame 7 (+1)",
           "points": 1
+        },
+        {
+          "frame": 8,
+          "comment_id": "18034536815692955",
+          "reason": "comment/vote A on Frame 8 (+1)",
+          "points": 1
         }
       ],
-      "balance": 7,
-      "lifetime_points": 7,
+      "balance": 8,
+      "lifetime_points": 8,
       "redeemed_rewards": []
     },
     "famkeschaafsmaterburg": {
@@ -159,6 +174,19 @@
           "frame": 7,
           "comment_id": "18258225103312275",
           "reason": "comment/vote A on Frame 7 (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "mnsi.choudhari": {
+      "history": [
+        {
+          "frame": 8,
+          "comment_id": "18133989241970999",
+          "reason": "comment/vote B on Frame 8 (+1)",
           "points": 1
         }
       ],
