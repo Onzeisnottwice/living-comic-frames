@@ -31,6 +31,11 @@
       "appearance": "Young man with curly dark brown hair, sunglasses pushed up on his head, light stubble.",
       "outfit": "Mustard-yellow utility jacket over a dark t-shirt, thin gold chain, vintage silver camera on a strap.",
       "drink": "Iced caramel coffee cup labeled 'Noah :)'."
+    },
+    "The Caretaker": {
+      "appearance": "Elderly woman with a short silver bob and round tortoiseshell glasses, warm knowing smile.",
+      "outfit": "Olive-green knit cardigan over a cream blouse, long dark skirt; carries a large ring of brass keys.",
+      "role": "Caretaker of the old building from Emma's sketch; recognised Emma's drawing style and revealed the architect still works upstairs (introduced Frame 9)."
     }
   },
   "scheduled_beats": [
@@ -50,7 +55,7 @@
       "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
     }
   ],
-  "current_frame": 8,
+  "current_frame": 9,
   "frames": [
     {
       "frame": 1,
@@ -58,7 +63,12 @@
       "ig_media_id": "17919871446473398",
       "permalink": "https://www.instagram.com/p/DgzT4HwO_Wm/",
       "caption_box": "Monday. Late again. Nothing unusual. Yet.",
-      "summary": "Inside a bustling cafe, Emma and Noah accidentally grab each other's coffee cups."
+      "summary": "Inside a bustling cafe, Emma and Noah accidentally grab each other's coffee cups.",
+      "visual": {
+        "location": "inferred from summary",
+        "note": "Inside a bustling cafe, Emma and Noah accidentally grab each other's coffee cups.",
+        "inferred": true
+      }
     },
     {
       "frame": 2,
@@ -67,7 +77,12 @@
       "ig_media_id": "17922488766519672",
       "permalink": "https://www.instagram.com/p/Dgz9_gFjEfw/",
       "caption_box": "First sip. Wrong drink. Right moment?",
-      "summary": "Outside the sunny cafe, Emma and Noah take their first sips and realize they swapped cups."
+      "summary": "Outside the sunny cafe, Emma and Noah take their first sips and realize they swapped cups.",
+      "visual": {
+        "location": "inferred from summary",
+        "note": "Outside the sunny cafe, Emma and Noah take their first sips and realize they swapped cups.",
+        "inferred": true
+      }
     },
     {
       "frame": 3,
@@ -76,7 +91,12 @@
       "ig_media_id": "18044672354890691",
       "permalink": "https://www.instagram.com/p/Dgz-oRnDM7n/",
       "caption_box": "Trade back. Stay a minute. Suddenly Monday wasn't late anymore.",
-      "summary": "Laughing on the sunny sidewalk outside the cafe, Emma and Noah hold out their cups to swap back as a sketch sheet flutters in the breeze between them."
+      "summary": "Laughing on the sunny sidewalk outside the cafe, Emma and Noah hold out their cups to swap back as a sketch sheet flutters in the breeze between them.",
+      "visual": {
+        "location": "inferred from summary",
+        "note": "Laughing on the sunny sidewalk outside the cafe, Emma and Noah hold out their cups to swap back as a sketch sheet flutters in the breeze between them.",
+        "inferred": true
+      }
     },
     {
       "frame": 4,
@@ -85,7 +105,12 @@
       "ig_media_id": "18027602498947174",
       "permalink": "https://www.instagram.com/p/Dg2SurYDGmF/",
       "caption_box": "Nice catch. Nicer sketch.",
-      "summary": "On the sunny sidewalk outside the cafe, Noah snatches Emma's runaway sketch sheet out of the air and admires her pencil drawing of the cafe facade, while a blushing Emma reaches to take it back, both holding their correct coffees."
+      "summary": "On the sunny sidewalk outside the cafe, Noah snatches Emma's runaway sketch sheet out of the air and admires her pencil drawing of the cafe facade, while a blushing Emma reaches to take it back, both holding their correct coffees.",
+      "visual": {
+        "location": "inferred from summary",
+        "note": "On the sunny sidewalk outside the cafe, Noah snatches Emma's runaway sketch sheet out of the air and admires her pencil drawing of the cafe facade, while a blushing Emma reaches to take it back, both ",
+        "inferred": true
+      }
     },
     {
       "frame": 5,
@@ -95,7 +120,12 @@
       "permalink": "https://www.instagram.com/p/Dg2wJjSjHMM/",
       "caption_box": "Come find the real building? I'll bring the camera.",
       "summary": "Still on the sunny sidewalk, Noah holds Emma's sketch and his vintage camera and invites her to come find the real building and photograph it (idea from @jitseschaafsma); a surprised, blushing Emma smiles and holds her 'Emma ♡' coffee.",
-      "community_credit": "@jitseschaafsma"
+      "community_credit": "@jitseschaafsma",
+      "visual": {
+        "location": "inferred from summary",
+        "note": "Still on the sunny sidewalk, Noah holds Emma's sketch and his vintage camera and invites her to come find the real building and photograph it (idea from @jitseschaafsma); a surprised, blushing Emma sm",
+        "inferred": true
+      }
     },
     {
       "frame": 6,
@@ -105,7 +135,14 @@
       "permalink": "https://www.instagram.com/p/Dg42yyxjIEB/",
       "caption_box": "Yes. But I pick the route.",
       "summary": "Emma says yes and leads the way on her own route, pointing ahead with her sketch and 'Emma ♡' coffee as she and Noah (camera around his neck, 'Noah :)' iced coffee) cross an ivy-covered cobblestone courtyard with a fountain and stone archway (idea from @floorrowannieuwland; readers voted B: Emma picks the route).",
-      "community_credit": "@floorrowannieuwland"
+      "community_credit": "@floorrowannieuwland",
+      "visual": {
+        "location": "Ivy-covered cobblestone courtyard with a fountain and stone archway",
+        "shot_type": "Medium-wide walking shot",
+        "time_of_day_lighting": "Daytime natural light",
+        "action": "Emma leads the way pointing ahead with her sketch, Noah follows",
+        "inferred": true
+      }
     },
     {
       "frame": 7,
@@ -115,7 +152,14 @@
       "permalink": "https://www.instagram.com/p/Dg7cC-8DeSC/",
       "caption_box": "Found it. But Noah got here first?",
       "summary": "At a colorful flower market, a nearly-discouraged Emma is comforted by Noah (hand on her shoulder; idea from @srushti_0311) as they find the real building from her sketch rising behind the flower stalls; Noah holds up an older photo of the exact same building, surprising Emma (scheduled beat 'Finding the Real Building'; readers voted A: flower market).",
-      "community_credit": "@srushti_0311"
+      "community_credit": "@srushti_0311",
+      "visual": {
+        "location": "Colorful outdoor flower market with the real building rising behind the stalls",
+        "shot_type": "Medium two-shot, eye level",
+        "time_of_day_lighting": "Bright daytime natural light",
+        "action": "Noah comforts Emma, then holds up an older photo of the same building",
+        "inferred": true
+      }
     },
     {
       "frame": 8,
@@ -137,8 +181,45 @@
         "C": "Your own twist"
       },
       "post_type": "CAROUSEL_ALBUM",
-      "carousel_slides": 8
+      "carousel_slides": 8,
+      "visual": {
+        "location": "Same flower market in front of the real building",
+        "shot_type": "Medium two-shot, eye level",
+        "time_of_day_lighting": "Bright daytime natural light",
+        "action": "Noah sheepishly confesses he has been here before; Emma looks on, surprised",
+        "inferred": true
+      }
+    },
+    {
+      "frame": 9,
+      "local_path": "/workspace/living-comic/frames/frame-09.jpg",
+      "github_path": "frames/frame-09.jpg",
+      "ig_media_id": "17921212644563008",
+      "permalink": "https://www.instagram.com/p/DhAlpFODAhQ/",
+      "caption_box": "At the door, someone was waiting.",
+      "speech": "I know that style. The architect still works upstairs!",
+      "summary": "Emma and Noah climb the stone steps to the building's arched green front door, where an elderly caretaker with a ring of brass keys recognises the style of Emma's sketch and tells them the architect still works upstairs; Emma and Noah exchange a surprised look (scheduled beat 'The Caretaker's Hint'; readers voted B 2-1: a stranger at the front door asks what they're up to).",
+      "visual": {
+        "location": "Front entrance of the old building: worn stone steps, arched dark-green wooden double door, ivy, iron lantern (no market)",
+        "shot_type": "Low angle from the steps looking up at the caretaker in the doorway; Emma and Noah in the foreground three-quarter view",
+        "time_of_day_lighting": "Late-afternoon golden hour, warm long light",
+        "action": "New character (the caretaker) in focus at the doorway, Emma holds up her sketch, Emma and Noah exchange a surprised look"
+      },
+      "community_credit": "@mnsi.choudhari, @tombr_98 (voted B)",
+      "shoutout_usernames": [
+        "mnsi.choudhari",
+        "tombr_98"
+      ],
+      "reader_prompt": {
+        "A": "Emma and Noah climb the stairs to meet the architect",
+        "B": "The caretaker shows them an old photo: a flashback to the day the building opened",
+        "C": "Your own twist"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 9,
+      "awaiting_manual_upload": false
     }
   ],
-  "frame_number_badge": "Include a small, bold cream-and-ink comic badge showing the frame number (e.g. '#6') in the top-right corner of every frame starting from Frame 6."
+  "frame_number_badge": "Include a small, bold cream-and-ink comic badge showing the frame number (e.g. '#6') in the top-right corner of every frame starting from Frame 6.",
+  "frames_awaiting_manual_upload": []
 }
