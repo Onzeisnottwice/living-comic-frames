@@ -43,7 +43,12 @@
     "18258225103312275",
     "18034536815692955",
     "18133989241970999",
-    "18143550229730493"
+    "18143550229730493",
+    "17966778483000451",
+    "17950201194086716",
+    "17898538986438309",
+    "18105147554534307",
+    "17928223041219963"
   ],
   "users": {
     "jitseschaafsma": {
@@ -64,10 +69,22 @@
           "comment_id": "17924580312243245",
           "reason": "comment/vote A (+1)",
           "points": 1
+        },
+        {
+          "frame": 10,
+          "comment_id": "18105147554534307",
+          "reason": "comment: Noah scared on the stairs / remembers the caretaker (+1)",
+          "points": 1
+        },
+        {
+          "frame": 10,
+          "comment_id": "18105147554534307",
+          "reason": "winning idea shaped Frame 10 (+5)",
+          "points": 5
         }
       ],
-      "balance": 7,
-      "lifetime_points": 7,
+      "balance": 13,
+      "lifetime_points": 13,
       "redeemed_rewards": []
     },
     "tombr_98": {
@@ -149,10 +166,16 @@
           "comment_id": "18034536815692955",
           "reason": "comment/vote A on Frame 8 (+1)",
           "points": 1
+        },
+        {
+          "frame": 10,
+          "comment_id": "17966778483000451",
+          "reason": "comment/vote A (+1)",
+          "points": 1
         }
       ],
-      "balance": 8,
-      "lifetime_points": 8,
+      "balance": 9,
+      "lifetime_points": 9,
       "redeemed_rewards": []
     },
     "famkeschaafsmaterburg": {
@@ -187,6 +210,45 @@
           "frame": 8,
           "comment_id": "18133989241970999",
           "reason": "comment/vote B on Frame 8 (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "shahidnadaf555": {
+      "history": [
+        {
+          "frame": 10,
+          "comment_id": "17950201194086716",
+          "reason": "comment/vote A (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "pankenguus": {
+      "history": [
+        {
+          "frame": 10,
+          "comment_id": "17898538986438309",
+          "reason": "comment/vote A (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
+      "redeemed_rewards": []
+    },
+    "sjiekesjoeke": {
+      "history": [
+        {
+          "frame": 10,
+          "comment_id": "17928223041219963",
+          "reason": "comment/vote A (+1)",
           "points": 1
         }
       ],
