@@ -55,7 +55,7 @@
       "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
     }
   ],
-  "current_frame": 9,
+  "current_frame": 10,
   "frames": [
     {
       "frame": 1,
@@ -217,6 +217,43 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 9,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 10,
+      "local_path": "/workspace/living-comic/frames/frame-10.jpg",
+      "github_path": "frames/frame-10.jpg",
+      "ig_media_id": "17939032617146528",
+      "permalink": "https://www.instagram.com/p/DhDKJnHjNZW/",
+      "duplicate_post": {
+        "ig_media_id": "18088463144370424",
+        "permalink": "https://www.instagram.com/p/DhDKFICjpRw/",
+        "note": "Accidental duplicate published 36s earlier on Dec 17 by a publish script that ran twice; user asked to delete it. Read comments from both until removed."
+      },
+      "caption_box": "Noah froze on the first step. He knew that smile.",
+      "speech": "Come on. Just a few stairs!",
+      "summary": "Inside the old building at the foot of a winding wooden staircase, Emma reaches back to encourage a nervous Noah, who grips the banister and looks up at the caretaker on the stairs above with a flicker of recognition, as if he knows her from his past (idea from @jitseschaafsma; readers voted A 5-0: climb the stairs to meet the architect).",
+      "visual": {
+        "location": "Interior: dim old stairwell with a winding wooden staircase, patterned wallpaper, framed pictures, brass wall lamp, tall window",
+        "shot_type": "Eye-level medium three-shot from the foot of the stairs, Noah in right foreground, caretaker above center",
+        "time_of_day_lighting": "Dusk: warm lamplight with blue evening light through the window",
+        "action": "Emma reaches out to coax Noah up; Noah hesitates gripping the banister; caretaker smiles knowingly with her keys"
+      },
+      "community_credit": "@jitseschaafsma (winning idea); @floorrowannieuwland, @shahidnadaf555, @pankenguus, @sjiekesjoeke (voted A)",
+      "shoutout_usernames": [
+        "jitseschaafsma",
+        "floorrowannieuwland",
+        "shahidnadaf555",
+        "pankenguus",
+        "sjiekesjoeke"
+      ],
+      "reader_prompt": {
+        "A": "Noah remembers: a flashback to five years ago, when the caretaker let a young Noah in to take his very first photo",
+        "B": "They reach the top floor, and a door marked \"Studio\" stands half open",
+        "C": "Your own twist"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 10,
       "awaiting_manual_upload": false
     }
   ],
