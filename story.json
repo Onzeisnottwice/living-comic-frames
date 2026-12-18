@@ -55,7 +55,7 @@
       "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
     }
   ],
-  "current_frame": 10,
+  "current_frame": 11,
   "frames": [
     {
       "frame": 1,
@@ -254,6 +254,35 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 10,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 11,
+      "local_path": "/workspace/living-comic/frames/frame-11.jpg",
+      "github_path": "frames/frame-11.jpg",
+      "ig_media_id": "18000733347075731",
+      "permalink": "https://www.instagram.com/p/DhFvOLtltkf/",
+      "caption_box": "Inside the open Studio, Noah found his very first photo.",
+      "speech": "Wait... is that ME in the back?!",
+      "summary": "Through the half-open top-floor door marked 'Studio' (vote B from @sjiekesjoeke), Emma and Noah discover Noah's very first photograph of the building from five years ago pinned to the architect's corkboard wall; Emma leans in and points in shock at a small figure in the background of the photo — herself holding a sketchbook (winning twist C from @mnsi.choudhari).",
+      "visual": {
+        "location": "Bright top-floor architect's studio: corkboard gallery wall with pinned sketches and Noah's vintage photo, rolled blueprints on drafting desk, tall skylights, half-open wooden door with frosted glass marked 'STUDIO' (no stairs, no caretaker)",
+        "shot_type": "Tight close-up / detail two-shot focusing on the pinned vintage photograph on the left and Emma & Noah's astonished faces in profile/three-quarter close-up on the right",
+        "time_of_day_lighting": "Bright natural skylight daylight mixed with a warm glowing architect's desk lamp shining directly onto the pinned photograph",
+        "action": "Emma leans in pointing directly at the tiny figure of herself in the background of Noah's five-year-old photo; Noah stares wide-eyed in stunned realization"
+      },
+      "community_credit": "@mnsi.choudhari (winning twist C); @sjiekesjoeke (voted B)",
+      "shoutout_usernames": [
+        "mnsi.choudhari",
+        "sjiekesjoeke"
+      ],
+      "reader_prompt": {
+        "A": "A familiar voice calls Emma's name from the doorway — the architect is her former mentor!",
+        "B": "Emma flips the photo over and finds a handwritten note pointing to a hidden rooftop garden",
+        "C": "Your own twist"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 11,
       "awaiting_manual_upload": false
     }
   ],
