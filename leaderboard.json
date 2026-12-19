@@ -50,7 +50,10 @@
     "18105147554534307",
     "17928223041219963",
     "18130643741301566",
-    "18667469401011618"
+    "18667469401011618",
+    "18024256130970404",
+    "18116767808621528",
+    "17917971594574939"
   ],
   "users": {
     "jitseschaafsma": {
@@ -83,10 +86,16 @@
           "comment_id": "18105147554534307",
           "reason": "winning idea shaped Frame 10 (+5)",
           "points": 5
+        },
+        {
+          "frame": 12,
+          "comment_id": "18116767808621528",
+          "reason": "comment/vote B on Frame 11 (+1)",
+          "points": 1
         }
       ],
-      "balance": 13,
-      "lifetime_points": 13,
+      "balance": 14,
+      "lifetime_points": 14,
       "redeemed_rewards": []
     },
     "tombr_98": {
@@ -174,10 +183,16 @@
           "comment_id": "17966778483000451",
           "reason": "comment/vote A (+1)",
           "points": 1
+        },
+        {
+          "frame": 12,
+          "comment_id": "18024256130970404",
+          "reason": "comment/vote B on Frame 11 (+1)",
+          "points": 1
         }
       ],
-      "balance": 9,
-      "lifetime_points": 9,
+      "balance": 10,
+      "lifetime_points": 10,
       "redeemed_rewards": []
     },
     "famkeschaafsmaterburg": {
@@ -270,10 +285,16 @@
           "comment_id": "18667469401011618",
           "reason": "comment/vote B on Frame 10 (+1)",
           "points": 1
+        },
+        {
+          "frame": 12,
+          "comment_id": "17917971594574939",
+          "reason": "comment/vote A on Frame 11 (+1)",
+          "points": 1
         }
       ],
-      "balance": 2,
-      "lifetime_points": 2,
+      "balance": 3,
+      "lifetime_points": 3,
       "redeemed_rewards": []
     }
   }
