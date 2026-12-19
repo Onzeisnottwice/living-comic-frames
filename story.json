@@ -4,7 +4,8 @@
     "username": "living_comic",
     "ig_user_id": "17841416361304891",
     "api_base": "https://graph.facebook.com/v22.0",
-    "token_env": "INSTAGRAM_ACCESS_TOKEN"
+    "token_env": "INSTAGRAM_ACCESS_TOKEN",
+    "publish_script": "/workspace/living-comic/publish_frame.py"
   },
   "github": {
     "repo": "Onzeisnottwice/living-comic-frames",
@@ -36,6 +37,11 @@
       "appearance": "Elderly woman with a short silver bob and round tortoiseshell glasses, warm knowing smile.",
       "outfit": "Olive-green knit cardigan over a cream blouse, long dark skirt; carries a large ring of brass keys.",
       "role": "Caretaker of the old building from Emma's sketch; recognised Emma's drawing style and revealed the architect still works upstairs (introduced Frame 9)."
+    },
+    "The Mentor": {
+      "appearance": "Distinguished older man in his late 50s with neat silver-streaked hair, short trimmed beard, round wire glasses, warm knowing smile.",
+      "outfit": "Tailored dark navy wool coat over a dark turtleneck; carries a rolled architectural blueprint.",
+      "role": "The architect of the old building and Emma's former mentor; revealed waiting at the glowing rooftop conservatory door (introduced Frame 12)."
     }
   },
   "scheduled_beats": [
@@ -52,10 +58,11 @@
     {
       "frame": 12,
       "title": "The Mentor Reveal",
-      "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow."
+      "beat": "The architect turns out to be Emma's former mentor (or someone tied to a secret behind the café sketch), revealing an invitation or a half-open door to a new location and leaving readers to choose between going in now or coming back tomorrow.",
+      "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 11,
+  "current_frame": 12,
   "frames": [
     {
       "frame": 1,
@@ -283,9 +290,52 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 11,
+      "awaiting_manual_upload": false,
+      "duplicate_post": {
+        "ig_media_id": "18038327516911783",
+        "permalink": "https://www.instagram.com/p/DhFvG8dGsJ2/",
+        "note": "Accidental duplicate published 60s earlier on Dec 18 before publish_frame.py was wired into the routine; user asked to delete it. Read comments from both until removed."
+      }
+    },
+    {
+      "frame": 12,
+      "local_path": "/workspace/living-comic/frames/frame-12.jpg",
+      "github_path": "frames/frame-12.jpg",
+      "ig_media_id": "18114675071632802",
+      "permalink": "https://www.instagram.com/p/DhIUhRsjffF/",
+      "caption_box": "The note on the back led to the rooftop garden.",
+      "speech": "Emma... I knew you'd find it.",
+      "summary": "Following the handwritten note on the back of Noah's vintage photo (winning vote B 2-1 from @floorrowannieuwland and @jitseschaafsma), Emma and Noah step out onto a lush hidden rooftop garden at twilight. Framed in the warm golden glow of a half-open glass conservatory door stands the architect — Emma's former mentor (scheduled beat 'The Mentor Reveal' & vote A from @sjiekesjoeke), holding a rolled blueprint and welcoming Emma with a warm smile.",
+      "visual": {
+        "location": "Hidden rooftop garden overlooking twilight city rooftops, stone terrace with potted olive trees, climbing ivy, warm golden string lights overhead, and an arched glass-and-iron rooftop conservatory with a half-open door",
+        "shot_type": "Wide-to-medium atmospheric establishing shot from slightly low on the terrace; Emma and Noah in left foreground three-quarter view facing the mentor framed in the conservatory doorway on the right",
+        "time_of_day_lighting": "Twilight blue & gold shift (user directive): moody indigo-blue twilight sky and shadows contrasted with warm golden string lights, golden interior glow from the conservatory, and dark navy-and-gold outer comic border, caption box, and #12 badge",
+        "action": "Emma clutches the flipped handwritten photo note in stunned recognition while Noah looks on in awe; the mentor stands in the half-open glowing doorway holding a rolled blueprint and smiling warmly"
+      },
+      "community_credit": "@floorrowannieuwland, @jitseschaafsma (winning vote B 2-1: rooftop garden note); @sjiekesjoeke (vote A: mentor reveal)",
+      "shoutout_usernames": [
+        "floorrowannieuwland",
+        "jitseschaafsma",
+        "sjiekesjoeke"
+      ],
+      "reader_prompt": {
+        "A": "Step inside the glowing conservatory tonight — the mentor has something hidden on the drafting table",
+        "B": "Come back tomorrow morning: meet the mentor at the corner café where Emma first drew the sketch",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 12,
       "awaiting_manual_upload": false
     }
   ],
   "frame_number_badge": "Include a small, bold cream-and-ink comic badge showing the frame number (e.g. '#6') in the top-right corner of every frame starting from Frame 6.",
-  "frames_awaiting_manual_upload": []
+  "frames_awaiting_manual_upload": [],
+  "next_frame_visual_override": {
+    "frame": 12,
+    "requested_by_user": "2026-12-19",
+    "theme": "Twilight blue & gold — moody indigo art with a dark navy-and-gold frame",
+    "artwork_palette": "Shift the entire illustration into a rich twilight blue and deep indigo color palette with warm golden highlights (lanterns, skylight glow, rim lighting) so Frame 12 feels like a dramatic, unmistakable visual chapter turn compared to Frame 11.",
+    "frame_chrome": "Use a bold dark navy-and-gold outer comic panel border, a dark navy narrative caption box in the top-left with crisp gold border and warm cream/gold comic lettering, and a matching dark navy-and-gold #12 badge in the top-right corner (one-frame visual shift for Frame 12; keep 1080x1350 RGB JPEG and consistent characters Emma, Noah, and any other cast).",
+    "apply_only_to_frame": 12
+  }
 }
