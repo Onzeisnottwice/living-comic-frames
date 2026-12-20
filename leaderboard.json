@@ -53,7 +53,9 @@
     "18667469401011618",
     "18024256130970404",
     "18116767808621528",
-    "17917971594574939"
+    "17917971594574939",
+    "18113202062217130",
+    "18093710663285636"
   ],
   "users": {
     "jitseschaafsma": {
@@ -240,10 +242,16 @@
           "comment_id": "18130643741301566",
           "reason": "winning idea shaping Frame 11 (+5)",
           "points": 5
+        },
+        {
+          "frame": 13,
+          "comment_id": "18093710663285636",
+          "reason": "comment/vote A on Frame 12 (+1)",
+          "points": 1
         }
       ],
-      "balance": 7,
-      "lifetime_points": 7,
+      "balance": 8,
+      "lifetime_points": 8,
       "redeemed_rewards": []
     },
     "shahidnadaf555": {
@@ -291,10 +299,16 @@
           "comment_id": "17917971594574939",
           "reason": "comment/vote A on Frame 11 (+1)",
           "points": 1
+        },
+        {
+          "frame": 13,
+          "comment_id": "18113202062217130",
+          "reason": "comment/vote A on Frame 12 (+1)",
+          "points": 1
         }
       ],
-      "balance": 3,
-      "lifetime_points": 3,
+      "balance": 4,
+      "lifetime_points": 4,
       "redeemed_rewards": []
     }
   }
