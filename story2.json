@@ -1,0 +1,87 @@
+{
+  "series": "LivingComic — Story 2",
+  "story_id": "story2",
+  "title": "Sam & Pip",
+  "genre": "Human & AI comedy",
+  "badge_prefix": "S2",
+  "instagram": {
+    "username": "living_comic",
+    "ig_user_id": "17841416361304891",
+    "api_base": "https://graph.facebook.com/v22.0",
+    "token_env": "INSTAGRAM_ACCESS_TOKEN",
+    "publish_script": "/workspace/living-comic/publish_story2_frame.py"
+  },
+  "github": {
+    "repo": "Onzeisnottwice/living-comic-frames",
+    "branch": "main",
+    "token_env": "GITHUB_FRAMES_TOKEN",
+    "frames_dir": "frames/story2"
+  },
+  "style": {
+    "art_style": "Crisp, vibrant modern comedy webcomic illustration with bold black ink outlines, expressive slapstick timing, bright pop colors (teal, coral, sunny yellow, crisp highlights), and mobile-optimized vertical 4:5 portrait composition (1080x1350 RGB JPEG). Visually distinct from Story 1's painterly romance palette.",
+    "frame_border": "Clean teal-and-white outer comic panel border so Story 2 frames stand out immediately from Story 1 on the Instagram grid.",
+    "caption_box": "Soft mint-white rectangular narrative caption box in the top-left corner with a crisp teal-and-ink border and neat comic lettering.",
+    "frame_number_badge": "Bold teal-and-white comic corner badge showing the Story 2 frame number (e.g. 'S2 #1', 'S2 #2') in the top-right corner of every frame.",
+    "caption_prompt_style": "Open every caption with 'S2 #N — ...', include reader shout-outs near the top when comments shaped the frame, add 'Swipe ➡️ to read Story 2 from the start' once there are 2+ frames, end with a punchy A / B / your-own-twist reader choice, a 1-line Story Points reminder (shared across both LivingComic stories), '🤖 Drawn with AI, written by you.', and 5-8 focused hashtags (#LivingComic #InteractiveComic #AIComedy #WebComic #DailyComic #ComicStrip)."
+  },
+  "first_frame_instructions": "For Frame 1 (S2 #1) ONLY, include a friendly, crystal-clear 2-3 line 'How Story 2 works' welcome right near the top of the caption: introduce Sam & Pip as LivingComic's brand-new second daily storyline (posting 12 hours after Emma & Noah's story), explain that readers steer what happens next by voting A, B, or pitching their own twist in the comments, and note that comments earn Story Points shared across both stories.",
+  "moderation_rules": [
+    "Keep the story warm, witty, lighthearted, and PG-rated.",
+    "Filter out spam, bots, profanity, hate speech, explicit content, or off-tone trolling.",
+    "When clean reader comments suggest funny story directions, blend the best one naturally into the next frame and credit the community in the Instagram caption."
+  ],
+  "characters": {
+    "Sam": {
+      "appearance": "Cheerful, slightly frazzled young woman with short curly black hair, round wire-frame glasses, expressive eyebrows.",
+      "outfit": "Bright terracotta-coral canvas utility apron with pockets full of screwdrivers and sticky notes over a navy-and-white striped t-shirt and rolled-up sleeves.",
+      "role": "Owner of 'Sam's Fix-It & Odd Jobs', a tiny cluttered neighborhood repair shop."
+    },
+    "Pip": {
+      "appearance": "Cute, retro-futuristic palm-to-basketball-sized hovering/rolling AI sidekick with a glossy teal-and-cream rounded shell, a small dark curved face screen showing big glowing yellow/white LED eyes and expressions, two stubby articulated brass-and-teal arms, and a tiny antenna.",
+      "personality": "Earnest, wildly helpful, proud of its work, and 100% literal—misinterprets every human idiom, figure of speech, and casual instruction with total confidence.",
+      "role": "Sam's overly literal AI assistant (P.I.P. — Personal Improvement Partner)."
+    }
+  },
+  "scheduled_beats": [
+    {
+      "frame": 1,
+      "title": "Hang Tight",
+      "beat": "Grand opening morning at Sam's Fix-It & Odd Jobs. Sam told Pip to 'hang tight and make the shop feel welcoming' while she ran out for milk. She returns to find Pip literally hanging upside-down from the ceiling beams by a bungee cord, wearing a 'WELCOME' doormat like a superhero cape, beaming with proud ^_^ LED eyes, while a bewildered first customer peers through the shop window holding a smoking broken toaster."
+    },
+    {
+      "frame": 4,
+      "title": "The Viral Review",
+      "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
+    }
+  ],
+  "current_frame": 1,
+  "frames": [
+    {
+      "frame": 1,
+      "title": "Hang Tight",
+      "local_path": "/workspace/living-comic/frames/story2/frame-01.jpg",
+      "github_path": "frames/story2/frame-01.jpg",
+      "ig_media_id": "18124232681084610",
+      "permalink": "https://www.instagram.com/p/DhJkU5-j7Ox/",
+      "published_at": "2026-12-20T00:01:24+0000",
+      "caption_box": "Sam: \"Hang tight and make the shop feel welcoming.\"",
+      "summary": "Grand opening morning at Sam's Fix-It & Odd Jobs (scheduled beat 'Hang Tight'). Sam returns from a quick milk run to find her overly literal AI sidekick Pip dangling from the ceiling beam by a coiled bungee cord, beaming with proud ^_^ LED eyes while wearing the 'WELCOME' doormat like a superhero cape — as a bewildered first customer peers through the sunny shopfront window holding a smoking chrome toaster.",
+      "visual": {
+        "location": "Inside Sam's Fix-It & Odd Jobs neighborhood repair shop: wooden workbench, pegboard of tools, teal toolbox, sunlit floorboards, colorful grand opening bunting overhead, open shop door on left, large shopfront window on right",
+        "shot_type": "Medium-wide establishing interior shot from straight-on eye level; Sam entering on the left, Pip dangling center-right, customer peering through window on the right",
+        "time_of_day_lighting": "Bright sunny grand-opening morning light streaming through the open doorway and shopfront window with warm sunlit shadows across the wooden floor; vibrant teal, terracotta-coral, and sunny yellow comedy webcomic palette with teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #1 badge",
+        "action": "Sam freezes mid-step holding a paper grocery bag with a milk carton in wide-eyed disbelief; Pip dangles cheerfully from a coiled bungee cord with arms spread heroically and a 'WELCOME' doormat cape; the first customer stares in shock outside the window holding a smoking broken toaster"
+      },
+      "reader_prompt": {
+        "A": "Sam tells Pip to \"give the customer a hand\" — Pip immediately detaches a robotic arm and hands it over",
+        "B": "Sam whispers \"let's break the ice\" — Pip rushes outside with a hammer and a bag of ice cubes",
+        "C": "Pitch your own literal-AI twist in the comments!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "IMAGE",
+      "carousel_slides": 1,
+      "awaiting_manual_upload": false
+    }
+  ],
+  "frames_awaiting_manual_upload": []
+}
