@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 12,
+  "current_frame": 13,
   "frames": [
     {
       "frame": 1,
@@ -325,6 +325,35 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 12,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 13,
+      "local_path": "/workspace/living-comic/frames/frame-13.jpg",
+      "github_path": "frames/frame-13.jpg",
+      "ig_media_id": "18134727893297412",
+      "permalink": "https://www.instagram.com/p/DhK434THyd6/",
+      "caption_box": "Inside the glass conservatory, the mentor pulled back the cloth.",
+      "speech": "Your lost sketch, Emma — and I left one room unfinished for you.",
+      "summary": "Following unanimous reader votes for A from @sjiekesjoeke and @mnsi.choudhari, Emma and Noah step inside the glowing glass rooftop conservatory tonight. Across a grand oak drafting table, Emma's former mentor pulls back a linen cloth to reveal a warm-lit miniature architectural scale model built from Emma's lost building sketch — and tells her he left one room unfinished for her.",
+      "visual": {
+        "location": "Interior of the lush glass-roofed rooftop conservatory studio at night: arched glass ceiling showing starry sky, hanging potted ferns, bookshelves packed with rolled blueprints, and a grand oak drafting table holding an illuminated miniature architectural scale model and sketches",
+        "shot_type": "High-angle three-quarter medium shot looking slightly down across the oak drafting table; Emma and Noah leaning in on the left in awe, The Mentor standing on the right lifting the cream linen cloth",
+        "time_of_day_lighting": "Nighttime interior bathed in rich warm amber-gold light from overhead brass pendant lamps and the glowing miniature architectural model, contrasting with emerald conservatory foliage and deep starry indigo through the glass panes",
+        "action": "The Mentor lifts the cream linen cloth off the glowing miniature building model with a warm smile; Emma presses a hand to her heart in astonishment while Noah holds his vintage camera and stares in amazement"
+      },
+      "community_credit": "@sjiekesjoeke, @mnsi.choudhari (unanimous vote A 2-0: step inside the conservatory tonight)",
+      "shoutout_usernames": [
+        "sjiekesjoeke",
+        "mnsi.choudhari"
+      ],
+      "reader_prompt": {
+        "A": "Emma spots a tiny brass key hidden inside the model's doorway — with a map to a secret cellar beneath the café",
+        "B": "Flashback 5 years ago: Noah remembers the rainy afternoon he snapped that first photo — and who stood beside Emma",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 13,
       "awaiting_manual_upload": false
     }
   ],
