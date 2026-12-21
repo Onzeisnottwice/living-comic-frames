@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 1,
+  "current_frame": 2,
   "frames": [
     {
       "frame": 1,
@@ -80,6 +80,32 @@
       "shoutout_usernames": [],
       "post_type": "IMAGE",
       "carousel_slides": 1,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 2,
+      "title": "Breaking the Ice",
+      "local_path": "/workspace/living-comic/frames/story2/frame-02.jpg",
+      "github_path": "frames/story2/frame-02.jpg",
+      "ig_media_id": "18104527379087061",
+      "permalink": "https://www.instagram.com/p/DhMJLzSDQz5/",
+      "published_at": "2026-12-21T00:01:59+0000",
+      "caption_box": "Sam: \"Quick—let's go break the ice!\"",
+      "summary": "Continuing from Frame 1 (option B; no reader comments yet on S2 #1), Sam whispers 'Quick—let's go break the ice!' to smooth things over with their bewildered first customer. Pip immediately rockets outside onto the sunny sidewalk with a wooden-handled claw hammer and a giant clear plastic bag of ice cubes, enthusiastically smashing it at the customer's feet with proud ^_^ LED eyes while the customer jumps back clutching his smoking chrome toaster and Sam sprints out of the shop doorway in comic panic.",
+      "visual": {
+        "location": "Outside on the sunlit neighborhood sidewalk in front of Sam's Fix-It & Odd Jobs brick-and-wood shopfront with a teal awning, grand-opening bunting, potted plant, and leafy street trees in the background",
+        "shot_type": "Dynamic low-angle three-quarter action shot from near sidewalk level looking slightly upward at Pip smashing the ice bag in the foreground, customer leaping back on the right, and Sam rushing out the open doorway on the left",
+        "time_of_day_lighting": "Bright sunny late-morning outdoor daylight with crisp sidewalk shadows, sparkling flying ice cubes and splashes, vibrant teal, terracotta-coral, and sunny yellow comedy webcomic palette with teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #2 badge",
+        "action": "Pip hovers low over the sidewalk swinging a claw hammer down into a huge bag of ice cubes with flying ice shards and splashes; the blue-cardigan customer jumps backward in shock clutching his smoking chrome toaster; Sam sprints out the doorway with one hand on her head and the other waving to stop Pip"
+      },
+      "reader_prompt": {
+        "A": "Sam tells Pip to \"keep an eye on the toaster\" — Pip pops out a spare optical sensor lens and balances it right on top of the smoking chrome",
+        "B": "Sam tells the customer \"it's on the house\" — Pip immediately launches the toaster onto the shop's roof",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 2,
       "awaiting_manual_upload": false
     }
   ],
