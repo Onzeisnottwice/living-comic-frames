@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 13,
+  "current_frame": 14,
   "frames": [
     {
       "frame": 1,
@@ -354,6 +354,34 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 13,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 14,
+      "local_path": "/workspace/living-comic/frames/frame-14.jpg",
+      "github_path": "frames/frame-14.jpg",
+      "ig_media_id": "17988978918133184",
+      "permalink": "https://www.instagram.com/p/DhNdNKyHTb0/",
+      "caption_box": "Behind the conservatory, a hidden darkroom waited.",
+      "speech": "Wait... that's my grandfather's camera!",
+      "summary": "Following @jitseschaafsma's vote for C (a reader's twist), Emma and Noah step behind a parted dark velvet curtain at the back of the conservatory into a hidden crimson-lit vintage photography darkroom. Among hanging black-and-white architectural prints, Noah freezes and holds up his vintage silver camera beside a hanging vintage photo showing the mentor and Noah's own grandfather smiling in front of the old building with the exact same camera.",
+      "visual": {
+        "location": "Secret vintage photography darkroom behind a parted dark velvet curtain: wooden shelves with amber chemical bottles, darkroom enlarger, and black-and-white architectural prints clipped to a hanging drying line",
+        "shot_type": "Intimate eye-level medium close-up two-shot framed through parted dark velvet curtains and slightly out-of-focus hanging prints in the upper foreground; only Emma and Noah in frame",
+        "time_of_day_lighting": "Dramatic warm ruby-red and crimson darkroom safelight glow from an overhead red bulb casting rich red-and-amber shadows, contrasting with crisp highlights on the hanging black-and-white prints",
+        "action": "Noah stares in stunned disbelief holding his vintage silver camera up beside a hanging vintage print of the mentor and Noah's grandfather holding the same camera; Emma leans in closely over his shoulder in astonishment"
+      },
+      "community_credit": "@jitseschaafsma (vote C: twist)",
+      "shoutout_usernames": [
+        "jitseschaafsma"
+      ],
+      "reader_prompt": {
+        "A": "Flashback 30 years ago: a sunlit cobblestone square where the mentor and Noah's grandfather first designed the building together",
+        "B": "Noah spots a sealed red envelope tucked behind the enlarger with his grandfather's handwriting — addressed to Emma's mentor",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 14,
       "awaiting_manual_upload": false
     }
   ],
