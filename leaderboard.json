@@ -56,7 +56,12 @@
     "17917971594574939",
     "18113202062217130",
     "18093710663285636",
-    "18056087750819295"
+    "18056087750819295",
+    "18038072249857041",
+    "18001227330070800",
+    "17926083117463410",
+    "18052136231833124",
+    "18158857825554597"
   ],
   "users": {
     "jitseschaafsma": {
@@ -101,10 +106,17 @@
           "comment_id": "18056087750819295",
           "reason": "comment/vote C on Frame 13 (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #3",
+          "comment_id": "17926083117463410",
+          "reason": "comment/vote A on S2 #2 (+1)",
+          "points": 1
         }
       ],
-      "balance": 15,
-      "lifetime_points": 15,
+      "balance": 16,
+      "lifetime_points": 16,
       "redeemed_rewards": []
     },
     "tombr_98": {
@@ -198,10 +210,17 @@
           "comment_id": "18024256130970404",
           "reason": "comment/vote B on Frame 11 (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #3",
+          "comment_id": "18158857825554597",
+          "reason": "comment/vote A on S2 #2 (+1)",
+          "points": 1
         }
       ],
-      "balance": 10,
-      "lifetime_points": 10,
+      "balance": 11,
+      "lifetime_points": 11,
       "redeemed_rewards": []
     },
     "famkeschaafsmaterburg": {
@@ -255,10 +274,17 @@
           "comment_id": "18093710663285636",
           "reason": "comment/vote A on Frame 12 (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #3",
+          "comment_id": "18038072249857041",
+          "reason": "comment/vote A on S2 #2 (+1)",
+          "points": 1
         }
       ],
-      "balance": 8,
-      "lifetime_points": 8,
+      "balance": 9,
+      "lifetime_points": 9,
       "redeemed_rewards": []
     },
     "shahidnadaf555": {
@@ -281,10 +307,17 @@
           "comment_id": "17898538986438309",
           "reason": "comment/vote A (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #3",
+          "comment_id": "18001227330070800",
+          "reason": "comment/vote B on S2 #2 (+1)",
+          "points": 1
         }
       ],
-      "balance": 1,
-      "lifetime_points": 1,
+      "balance": 2,
+      "lifetime_points": 2,
       "redeemed_rewards": []
     },
     "sjiekesjoeke": {
@@ -312,10 +345,17 @@
           "comment_id": "18113202062217130",
           "reason": "comment/vote A on Frame 12 (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #3",
+          "comment_id": "18052136231833124",
+          "reason": "comment/vote B on S2 #2 (+1)",
+          "points": 1
         }
       ],
-      "balance": 4,
-      "lifetime_points": 4,
+      "balance": 5,
+      "lifetime_points": 5,
       "redeemed_rewards": []
     }
   }
