@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 14,
+  "current_frame": 15,
   "frames": [
     {
       "frame": 1,
@@ -382,6 +382,34 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 14,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 15,
+      "local_path": "/workspace/living-comic/frames/frame-15.jpg",
+      "github_path": "frames/frame-15.jpg",
+      "ig_media_id": "17883323112562544",
+      "permalink": "https://www.instagram.com/p/DhQCvDFJXB4/",
+      "caption_box": "Side by side on the light table, two perspectives of the same moment.",
+      "speech": "It's addressed to both of us...",
+      "summary": "Following @mnsi.choudhari's winning C twist, Emma and Noah place Emma's old architectural sketch and Noah's vintage black-and-white photograph side by side on a glowing glass light table — revealing the exact same building and moment captured from two perspectives. As they lift the edges of the sketch and photo, they uncover a thick cream envelope sealed with burgundy wax tucked directly beneath them, addressed in dark ink: 'For Emma & Noah.'",
+      "visual": {
+        "location": "Illuminated frosted-glass architectural light table framed in walnut wood, with Noah's vintage silver camera, a brass loupe, and a sharpened drafting pencil resting on the wooden rim",
+        "shot_type": "Steep overhead top-down close-up (flat-lay POV detail shot) focused on the glowing glass surface and Emma's and Noah's hands entering from bottom-left and bottom-right",
+        "time_of_day_lighting": "Clean, luminous warm-white under-lighting radiating upward through the frosted glass light table, illuminating the translucent paper edges, accented by soft cool early-morning light across the dark walnut frame",
+        "action": "Emma's hand (teal sleeve, maroon knit cuff) lifts the corner of her architectural sketch on the left while Noah's hand (mustard jacket sleeve) lifts his black-and-white photo on the right, revealing the burgundy wax-sealed cream envelope addressed 'For Emma & Noah' hidden underneath"
+      },
+      "community_credit": "@mnsi.choudhari (winning twist C: Emma's sketch beside Noah's photo & sealed letter addressed to them both)",
+      "shoutout_usernames": [
+        "mnsi.choudhari"
+      ],
+      "reader_prompt": {
+        "A": "They break the wax seal and find two train tickets and a hand-drawn map leading to a seaside lighthouse at dawn",
+        "B": "Flashback 30 years ago: a bustling rain-swept architectural studio where the mentor and Noah's grandfather seal the very same envelope",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 15,
       "awaiting_manual_upload": false
     }
   ],
