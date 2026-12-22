@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 2,
+  "current_frame": 3,
   "frames": [
     {
       "frame": 1,
@@ -106,6 +106,36 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 2,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 3,
+      "title": "Keeping an Eye on It",
+      "local_path": "/workspace/living-comic/frames/story2/frame-03.jpg",
+      "github_path": "frames/story2/frame-03.jpg",
+      "ig_media_id": "17878986279639308",
+      "permalink": "https://www.instagram.com/p/DhOt3VFDNE6/",
+      "published_at": "2026-12-22T00:00:56+0000",
+      "caption_box": "Sam: \"Just keep an eye on the toaster while I grab the manual!\"",
+      "summary": "Shaped by winning reader vote Option A (@mnsi.choudhari, @jitseschaafsma, @floorrowannieuwland; 3 votes for A vs 2 for B). Back inside at the repair workbench, Sam grabs the toaster manual and tells Pip to 'keep an eye on the toaster.' Pip literally pops out a spare optical sensor lens and balances a giant glowing yellow-and-teal eyeball right on top of the smoking chrome toaster, beaming proudly while Sam groans with her hand on her head and the blue-cardigan customer stares in wide-eyed bewilderment.",
+      "visual": {
+        "location": "Close-up at the cluttered wooden repair workbench inside Sam's Fix-It & Odd Jobs, covered with brass gears, coiled wires, sticky notes, a teal mug, pens, and an articulated overhead workshop lamp",
+        "shot_type": "Tight medium close-up, slightly high-angle three-quarter tabletop shot across the workbench with the smoking chrome toaster and giant optical lens in center foreground, Pip hovering on the right, and Sam and the blue-cardigan customer reacting behind the bench",
+        "time_of_day_lighting": "Warm cozy midday interior workshop lighting with a bright golden spotlight beam from the overhead desk lamp illuminating the smoking chrome toaster and gleaming optical lens against cooler teal workshop shelves, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #3 badge",
+        "action": "Pip hovers proudly beside the workbench with an open spare-parts hatch and a screwdriver, presenting the giant glowing yellow-and-teal optical sensor eyeball lens balanced directly on top of the smoking chrome toaster; Sam holds the 'TOASTER MANUAL' and presses a hand to her head in exasperation; the blue-cardigan customer leans in staring in stunned fascination"
+      },
+      "reader_prompt": {
+        "A": "The customer calls it \"genius avant-garde tech\" and posts an absurdly glowing 5-star review—suddenly a line of quirky neighbors forms outside the shop!",
+        "B": "Pip's optical lens decides the toast is ready and launches two slices straight into the customer's hands, earning an instant viral 5-star review!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [
+        "mnsi.choudhari",
+        "jitseschaafsma",
+        "floorrowannieuwland"
+      ],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 3,
       "awaiting_manual_upload": false
     }
   ],
