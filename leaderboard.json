@@ -62,7 +62,9 @@
     "17926083117463410",
     "18052136231833124",
     "18158857825554597",
-    "18022073705783073"
+    "18022073705783073",
+    "18206211052379433",
+    "17916776487574071"
   ],
   "users": {
     "jitseschaafsma": {
@@ -365,10 +367,31 @@
           "comment_id": "18052136231833124",
           "reason": "comment/vote B on S2 #2 (+1)",
           "points": 1
+        },
+        {
+          "story": "story2",
+          "frame": "S2 #4",
+          "comment_id": "18206211052379433",
+          "reason": "comment/vote A on S2 #3 (+1)",
+          "points": 1
         }
       ],
-      "balance": 5,
-      "lifetime_points": 5,
+      "balance": 6,
+      "lifetime_points": 6,
+      "redeemed_rewards": []
+    },
+    "emiel.kamzol": {
+      "history": [
+        {
+          "story": "story2",
+          "frame": "S2 #4",
+          "comment_id": "17916776487574071",
+          "reason": "comment/vote B on S2 #3 (+1)",
+          "points": 1
+        }
+      ],
+      "balance": 1,
+      "lifetime_points": 1,
       "redeemed_rewards": []
     }
   }
