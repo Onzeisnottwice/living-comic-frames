@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 3,
+  "current_frame": 4,
   "frames": [
     {
       "frame": 1,
@@ -136,6 +136,35 @@
       ],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 3,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 4,
+      "title": "The Viral Review",
+      "local_path": "/workspace/living-comic/frames/story2/frame-04.jpg",
+      "github_path": "frames/story2/frame-04.jpg",
+      "ig_media_id": "18019271855987244",
+      "permalink": "https://www.instagram.com/p/DhRTl5qpQST/",
+      "published_at": "2026-12-23T00:09:04+0000",
+      "caption_box": "Sam: \"Our 5-star review went viral—roll out the red carpet!\"",
+      "summary": "Shaped by a 1-1 reader vote tie between Option A (@sjiekesjoeke) and Option B (@emiel.kamzol), blended with scheduled beat Frame 4 ('The Viral Review'). Pip's eyeball-toaster launches two crisp golden slices of toast into the delighted blue-cardigan customer's hands, who beams while holding up his 5-star phone review as a huge winding line of quirky neighbors forms down the block outside Sam's shop. When Sam tells Pip to 'roll out the red carpet,' Pip literally unrolls a plush crimson red carpet roll down the sidewalk while Sam clutches her head in overwhelmed shock in the doorway.",
+      "visual": {
+        "location": "Wide golden-hour neighborhood street and concrete sidewalk stretching down the block outside Sam's Fix-It & Odd Jobs brick-and-wood shopfront, with leafy street trees and neighboring storefronts",
+        "shot_type": "Elevated high-angle wide three-quarter street-view shot looking diagonally down the long sidewalk queue from above-right toward Sam's open doorway on the upper-left",
+        "time_of_day_lighting": "Warm golden-hour late-afternoon sunlight casting long amber shadows across the sidewalk and brick shopfront with glowing sunbeams through the trees, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #4 badge",
+        "action": "Pip hovers low in the center-foreground cheerfully pushing and unrolling a thick plush crimson red carpet roll straight down the sidewalk; in the lower-right foreground, the blue-cardigan customer beams holding two crisp golden slices of toast, his eyeball-topped chrome toaster, and his phone showing five gold stars; Sam stands in the open shop doorway clutching her head in jaw-dropped overwhelm; a packed line of quirky neighbors holding odd broken gadgets (a cuckoo clock, boombox, floor lamp, etc.) queues down the red carpet"
+      },
+      "reader_prompt": {
+        "A": "The elderly neighbor hands over her broken cuckoo clock, and Sam tells Pip to \"make it run like clockwork\"—so Pip mounts it on tiny wind-up legs and it sprints down the street!",
+        "B": "Sam whispers \"we need to cut the line down to size,\" and Pip pulls out giant golden ceremonial scissors to snip the red carpet in half!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [
+        "sjiekesjoeke",
+        "emiel.kamzol"
+      ],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 4,
       "awaiting_manual_upload": false
     }
   ],
