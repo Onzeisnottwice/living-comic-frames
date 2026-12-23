@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 15,
+  "current_frame": 16,
   "frames": [
     {
       "frame": 1,
@@ -410,6 +410,34 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 15,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 16,
+      "local_path": "/workspace/living-comic/frames/frame-16.jpg",
+      "github_path": "frames/frame-16.jpg",
+      "ig_media_id": "18660968305053888",
+      "permalink": "https://www.instagram.com/p/DhSnF3KFsC0/",
+      "caption_box": "Inside the wax-sealed envelope: two dawn tickets and a hand-drawn map.",
+      "speech": "Next stop — the lighthouse at dawn!",
+      "summary": "Following @floorrowannieuwland's winning vote A, Emma and Noah break the burgundy wax seal on the envelope to discover two vintage dawn train tickets and a hand-drawn map leading to a seaside lighthouse. They hurry excitedly along an open-air European coastal train platform at sunrise as the classic passenger train steams beside them and the distant lighthouse silhouette rises above the misty ocean cliffs.",
+      "visual": {
+        "location": "Open-air European seaside train station platform along a cobblestone sea wall, with a vintage blue coastal passenger train idling and steaming on the left, and calm dawn ocean stretching toward a distant cliffside lighthouse on the right",
+        "shot_type": "Dynamic low-angle wide-to-medium three-quarter establishing shot looking along the coastal platform, showing Emma and Noah three-quarter length walking briskly forward together",
+        "time_of_day_lighting": "Crisp early dawn golden hour with pastel peach, rose-gold, and pale lavender sunrise sky, soft sea mist, and warm golden rim lighting across their hair and jackets",
+        "action": "Emma walks briskly holding the unfolded hand-drawn lighthouse map and the opened wax-sealed cream envelope while smiling excitedly at Noah; Noah grins back holding up two vintage cream paper train tickets with his silver camera slung across his chest"
+      },
+      "community_credit": "@floorrowannieuwland (winning vote A: break the wax seal to find two train tickets and a hand-drawn map to a seaside lighthouse at dawn)",
+      "shoutout_usernames": [
+        "floorrowannieuwland"
+      ],
+      "reader_prompt": {
+        "A": "On board the coastal train, the ticket conductor punches their tickets, recognizes the lighthouse sketch, and hands Emma a folded note from her mentor",
+        "B": "They arrive at the windswept seaside lighthouse and find the heavy oak door unlocked — with fresh footprints leading up the spiral staircase",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 16,
       "awaiting_manual_upload": false
     }
   ],
