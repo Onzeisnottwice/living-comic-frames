@@ -64,7 +64,8 @@
     "18158857825554597",
     "18022073705783073",
     "18206211052379433",
-    "17916776487574071"
+    "17916776487574071",
+    "18199723999403651"
   ],
   "users": {
     "jitseschaafsma": {
@@ -220,10 +221,21 @@
           "comment_id": "18158857825554597",
           "reason": "comment/vote A on S2 #2 (+1)",
           "points": 1
+        },
+        {
+          "frame": 15,
+          "comment_id": "18199723999403651",
+          "reason": "comment/vote A on Frame 15 (+1)",
+          "points": 1
+        },
+        {
+          "frame": 16,
+          "reason": "winning vote A shaped Frame 16 (+5)",
+          "points": 5
         }
       ],
-      "balance": 11,
-      "lifetime_points": 11,
+      "balance": 17,
+      "lifetime_points": 17,
       "redeemed_rewards": []
     },
     "famkeschaafsmaterburg": {
