@@ -67,7 +67,8 @@
     "17916776487574071",
     "18199723999403651",
     "18160832104480423",
-    "18156539518523890"
+    "18156539518523890",
+    "18229202245356681"
   ],
   "users": {
     "jitseschaafsma": {
@@ -317,10 +318,22 @@
           "comment_id": "18022073705783073",
           "reason": "winning suggestion for Frame 15 (+5)",
           "points": 5
+        },
+        {
+          "frame": 17,
+          "comment_id": "18229202245356681",
+          "reason": "comment/twist C on Frame 16 (+1)",
+          "points": 1
+        },
+        {
+          "frame": 17,
+          "comment_id": "18229202245356681",
+          "reason": "winning suggestion for Frame 17 (+5)",
+          "points": 5
         }
       ],
-      "balance": 15,
-      "lifetime_points": 15,
+      "balance": 21,
+      "lifetime_points": 21,
       "redeemed_rewards": []
     },
     "shahidnadaf555": {
