@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 16,
+  "current_frame": 17,
   "frames": [
     {
       "frame": 1,
@@ -438,6 +438,34 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 16,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 17,
+      "local_path": "/workspace/living-comic/frames/frame-17.jpg",
+      "github_path": "frames/frame-17.jpg",
+      "ig_media_id": "18128510942283169",
+      "permalink": "https://www.instagram.com/p/DhVL0heDUxe/",
+      "caption_box": "Inside the lighthouse, a decades-old mural waited on the curved stone wall.",
+      "speech": "Why did my grandfather leave their hands unfinished?",
+      "summary": "Following @mnsi.choudhari's winning C twist, Emma and Noah step inside the circular stone interior of the seaside lighthouse and discover a sweeping decades-old mural painted by Noah's grandfather on the curved wall. The mural depicts two painted figures against a coastal cliff who unmistakably resemble Emma and Noah reaching toward each other — except the circular space right between their outstretched hands was left as bare, raw unfinished plaster.",
+      "visual": {
+        "location": "Circular whitewashed stone interior of the old seaside lighthouse, with a dark wrought-iron spiral staircase curving up the left wall, tall narrow arched windows on the right, a dusty shelf of dried paint jars and brushes below, and a sweeping weathered mural painted across the curved central wall",
+        "shot_type": "Atmospheric medium-wide rear three-quarter shot from slightly behind and to the right of Emma and Noah in the lower foreground, looking up past them to frame both fully painted mural figures and the unfinished plaster gap between their hands",
+        "time_of_day_lighting": "Cool coastal mid-morning sunlight streaming in dusty diagonal sunbeams (god rays) through the tall arched lighthouse windows, warmly illuminating the muted ochre and cerulean mural against cool slate-blue stone interior shadows",
+        "action": "Emma raises one hand gently toward the bare unfinished plaster gap between the two painted hands on the mural in wonder, while Noah gazes up beside her in stunned fascination asking why his grandfather left their hands unfinished"
+      },
+      "community_credit": "@mnsi.choudhari (winning twist C: inside the lighthouse, they discover a decades-old mural painted by Noah's grandfather resembling Emma and Noah with the space between their hands left unfinished)",
+      "shoutout_usernames": [
+        "mnsi.choudhari"
+      ],
+      "reader_prompt": {
+        "A": "Emma spots a brass key tucked inside one of the dusty paint jars — unlocking a secret door to the sunlit glass lantern room at the very top of the lighthouse",
+        "B": "Flashback 40 years ago: a stormy night inside the lighthouse as Noah's grandfather paints the mural by candlelight — and intentionally leaves their hands unfinished for a reason",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 17,
       "awaiting_manual_upload": false
     }
   ],
