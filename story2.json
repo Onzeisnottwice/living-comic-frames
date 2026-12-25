@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 5,
+  "current_frame": 6,
   "frames": [
     {
       "frame": 1,
@@ -194,6 +194,34 @@
       ],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 5,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 6,
+      "title": "Buying Time",
+      "local_path": "/workspace/living-comic/frames/story2/frame-06.jpg",
+      "github_path": "frames/story2/frame-06.jpg",
+      "ig_media_id": "18021725519752887",
+      "permalink": "https://www.instagram.com/p/DhWcjHRmIpp/",
+      "published_at": "2026-12-25T00:03:31+0000",
+      "caption_box": "Sam: \"The crowd is huge—go buy us some time!\"",
+      "summary": "Shaped by winning reader Option C pitch from @mnsi.choudhari. Overwhelmed by the crowd still peering through the shop window at night, Sam tells Pip to 'buy us some time.' Pip zips out and returns inside the shop pushing a metal grocery shopping cart piled sky-high with alarm clocks, wall clocks, a wooden clock, digital clocks, and hourglasses (with a long paper receipt trailing), beaming proudly with ^_^ LED eyes as it asks 'Will this be enough?' while Sam stares in stunned disbelief from behind the front counter.",
+      "visual": {
+        "location": "Inside the main front sales counter and open shop floor of Sam's Fix-It & Odd Jobs, with the large glass storefront window behind Pip showing the dark night street and waiting neighbors peering in",
+        "shot_type": "Dynamic eye-level medium-wide two-shot from inside the shop looking diagonally across the wooden front counter and shop floor toward Pip and the overflowing shopping cart",
+        "time_of_day_lighting": "Nighttime—cozy warm golden overhead pendant shop lighting illuminating the cluttered interior, contrasting with the deep dark indigo night sky and glowing vintage streetlamps outside the front window, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #6 badge",
+        "action": "Pip hovers energetically in the center-right foreground pushing a gleaming metal shopping cart piled teeteringly high with clocks and hourglasses (with a trailing paper receipt and dangling yellow price tag), beaming proudly with glowing ^_^ LED eyes and a speech bubble reading 'Will this be enough?'; Sam leans over the wooden front counter on the left holding a clipboard and gesturing in jaw-dropped disbelief; the elderly neighbor and other customers peer in through the glass storefront behind Pip"
+      },
+      "reader_prompt": {
+        "A": "The headphones guy bursts in and begs Pip to \"crank up the bass\" on his boombox—so Pip literally straps a giant singing bass fish to the top of the stereo!",
+        "B": "Every clock in the cart strikes the hour at once—deafening alarms erupt as Sam yells \"kill the noise!\" and Pip grabs a giant flyswatter to swat the sound waves!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [
+        "mnsi.choudhari"
+      ],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 6,
       "awaiting_manual_upload": false
     }
   ],
