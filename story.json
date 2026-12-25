@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 17,
+  "current_frame": 18,
   "frames": [
     {
       "frame": 1,
@@ -466,6 +466,35 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 17,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 18,
+      "local_path": "/workspace/living-comic/frames/frame-18.jpg",
+      "github_path": "frames/frame-18.jpg",
+      "ig_media_id": "18360270205268070",
+      "permalink": "https://www.instagram.com/p/DhXwuNDpXTr/",
+      "caption_box": "When their fingers met, the sunlight finished what the paint left bare.",
+      "speech": null,
+      "inscription": "Some stories can only be finished together.",
+      "summary": "Following @mnsi.choudhari's winning C twist, Emma and Noah stand close together in front of the lighthouse mural and clasp hands. Low golden afternoon sunlight casts the crisp shadow of their joined hands directly into the bare circular plaster gap between the painted figures — completing the unfinished mural and revealing a hidden carved inscription glowing in the raking light: 'Some stories can only be finished together.'",
+      "visual": {
+        "location": "Close-up against the sunlit curved stone mural wall inside the seaside lighthouse, centered on the glowing circular bare-plaster gap where the hidden inscription is carved",
+        "shot_type": "Intimate tight medium close-up side-profile two-shot of Emma (left) and Noah (right) facing each other closely in the foreground, framing their clasped hands and the glowing shadow-completed circle between them",
+        "time_of_day_lighting": "Dramatic low-angle golden afternoon raking sunlight streaming diagonally across the textured stone wall in rich honey-gold and warm amber tones with deep indigo-violet shadows and floating dust motes",
+        "action": "Emma and Noah gaze warmly into each other's eyes with soft, amazed smiles while clasping hands in front of the wall; the crisp dark shadow of their joined hands bridges the mural gap right beneath the newly revealed inscription 'Some stories can only be finished together.'"
+      },
+      "community_credit": "@mnsi.choudhari (winning twist C: Emma and Noah join hands in front of the mural so their shadows complete the unfinished painting and reveal the hidden inscription 'Some stories can only be finished together.')",
+      "shoutout_usernames": [
+        "mnsi.choudhari"
+      ],
+      "reader_prompt": {
+        "A": "A hidden seam beneath the inscription opens a secret stone doorway onto a windswept cliffside balcony overlooking the sunset sea — where Emma's mentor is waiting",
+        "B": "Flashback 40 years ago: a bustling golden-hour harbour café where Noah's grandfather first sketches the lighthouse mural on a paper napkin for a young architect",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 18,
       "awaiting_manual_upload": false
     }
   ],
