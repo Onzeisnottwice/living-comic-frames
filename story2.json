@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 6,
+  "current_frame": 7,
   "frames": [
     {
       "frame": 1,
@@ -222,6 +222,32 @@
       ],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 6,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 7,
+      "title": "Kill the Noise!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-07.jpg",
+      "github_path": "frames/story2/frame-07.jpg",
+      "ig_media_id": "18133483175292999",
+      "permalink": "https://www.instagram.com/p/DhZBu9WjYC9/",
+      "published_at": "2026-12-26T00:06:55+0000",
+      "caption_box": "Sam: \"Every clock went off at once—Pip, kill the noise!\"",
+      "summary": "No new reader comments arrived on Frame 6 (Christmas Day), so the story continued with Frame 6's Option B beat. Early the next morning in the sunlit back alley behind Sam's shop, every single alarm clock and cuckoo clock in Pip's overflowing shopping cart goes off at once ('RING! RING! BEEP!'), startling an orange alley cat off a wooden crate and waking an upstairs pajama-clad neighbor. Sam bursts out the back screen door clamping her ears and yells 'Pip, kill the noise!'—so Pip zooms mid-air in action-hero mode with fierce glowing >_< LED eyes, swinging a giant yellow-and-teal flyswatter straight into the bursting sound waves over the cart.",
+      "visual": {
+        "location": "Sunlit cobblestone back alley / service courtyard behind Sam's Fix-It & Odd Jobs, flanked by warm brick apartment walls, a propped-open wooden back screen door, potted plants, and stacked wooden crates",
+        "shot_type": "Dynamic slight low-angle action shot looking slightly upward from behind the overflowing shopping cart toward Pip mid-air on the right and Sam in the back doorway on the left",
+        "time_of_day_lighting": "Crisp, bright early-morning daylight with pale blue sky and golden-white sunrise sunbeams slanting diagonally down the brick alley, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #7 badge",
+        "action": "Pip hovers mid-air in the upper-right swinging a giant yellow-and-teal flyswatter directly into a bright comic starburst of sound waves ('RING! RING! BEEP!') erupting from the overflowing metal shopping cart of ringing alarm and cuckoo clocks; Sam bursts out the open back screen door on the left clamping both hands tightly over her ears in comedic agony; a startled orange tabby cat leaps off a wooden crate on the right while a sleepy neighbor in striped pajamas peeks out of an upstairs window clutching a mug"
+      },
+      "reader_prompt": {
+        "A": "The upstairs neighbor marches down in her slippers and tells Sam she's \"had it up to here\" with the racket—so Pip builds a giant cardboard ceiling right at her forehead height!",
+        "B": "The headphones guy bursts in and begs Pip to \"crank up the bass\" on his boombox—so Pip literally straps a giant singing bass fish to the top of the stereo!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 7,
       "awaiting_manual_upload": false
     }
   ],
