@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 18,
+  "current_frame": 19,
   "frames": [
     {
       "frame": 1,
@@ -495,6 +495,32 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 18,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 19,
+      "local_path": "/workspace/living-comic/frames/frame-19.jpg",
+      "github_path": "frames/frame-19.jpg",
+      "ig_media_id": "18108205049478111",
+      "permalink": "https://www.instagram.com/p/DhaV49_JUd8/",
+      "caption_box": "A hidden seam clicked open onto a cliffside balcony above the sea.",
+      "speech": "You two finally found the missing piece.",
+      "summary": "Continuing naturally along Option A from Frame 18 (no reader comments had been posted on Frame 18 yet), a hidden stone seam beneath the mural inscription clicks open into a secret arched doorway. Emma and Noah step out onto a windswept cliffside stone balcony high above the sunset ocean — where Emma's mentor is waiting by the balustrade holding a rolled architectural blueprint and smiling warmly as he tells them they finally found the missing piece.",
+      "visual": {
+        "location": "Open-air windswept cliffside stone balcony jutting out from the exterior of the seaside lighthouse, high above crashing ocean waves and jagged coastal cliffs",
+        "shot_type": "Sweeping wide-angle three-quarter establishing shot capturing the newly opened arched stone doorway on the left, Emma and Noah stepping out onto the balcony, The Mentor standing further right by the weathered stone balustrade, and the expansive sunset sea horizon",
+        "time_of_day_lighting": "Dramatic blazing coastal sunset transitioning to dusk with burnt-orange, rose-crimson, and deep twilight-violet clouds, shimmering golden ocean reflections, and warm sunset rim lighting against cool sea-breeze shadows",
+        "action": "Emma (maroon scarf fluttering in the wind) and Noah step out from the arched stone doorway in wide-eyed surprise as The Mentor turns from the stone railing holding a rolled white architectural blueprint with a warm, knowing smile"
+      },
+      "community_credit": null,
+      "shoutout_usernames": [],
+      "reader_prompt": {
+        "A": "The Mentor unrolls the blueprint on the stone balustrade — revealing an unfinished seaside pavilion designed 40 years ago by him and Noah's grandfather, with a space left for two new names",
+        "B": "Flashback 40 years ago: a bustling golden-hour harbour café where Noah's grandfather and a young Mentor first sketch the lighthouse mural and pavilion on a paper napkin",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 19,
       "awaiting_manual_upload": false
     }
   ],
