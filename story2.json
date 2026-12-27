@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 7,
+  "current_frame": 8,
   "frames": [
     {
       "frame": 1,
@@ -248,6 +248,32 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 7,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 8,
+      "title": "Up to HERE!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-08.jpg",
+      "github_path": "frames/story2/frame-08.jpg",
+      "ig_media_id": "17936708520162851",
+      "permalink": "https://www.instagram.com/p/DhbmDrNpW4q/",
+      "published_at": "2026-12-27T00:02:49+0000",
+      "caption_box": "Neighbor: \"I've had it up to HERE with the racket!\"",
+      "summary": "No new reader comments arrived on Frame 7, so the story continued with Frame 7's Option A beat. The upstairs neighbor (striped pajamas, curlers, fuzzy pink slippers) storms into Sam's back workshop declaring she's 'had it up to HERE' with the racket—so Pip literally tapes together a giant cardboard-box ceiling (FRAGILE / THIS SIDE UP stamps) at exactly her forehead height. She and Sam both BONK! into it while Pip proudly holds its tape roll with ^_^ LED eyes: 'Exactly up to here!'",
+      "visual": {
+        "location": "Sam's cluttered back workshop/storeroom with pegboard tool walls, workbenches, hanging lamps and a big skylight (first time in this room)",
+        "shot_type": "High-angle wide overhead view looking diagonally down across the cardboard ceiling into the room",
+        "time_of_day_lighting": "Bright midday daylight beaming down through the skylight plus warm hanging work lamps, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #8 badge",
+        "action": "Giant taped cardboard ceiling spans the room at forehead height; the pajama-clad neighbor and Sam both clutch their heads after BONK!-ing into it; Pip hovers center holding a packing-tape roll and tape gun, beaming ^_^ with a speech bubble 'Exactly up to here!'"
+      },
+      "reader_prompt": {
+        "A": "Sam tells Pip to \"raise the roof\" so the neighbor can stand up—so Pip throws a full-blown disco party, glitter ball and all!",
+        "B": "The headphones guy bursts in and begs Pip to \"crank up the bass\" on his boombox—so Pip literally straps a giant singing bass fish to the top of the stereo!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 8,
       "awaiting_manual_upload": false
     }
   ],
