@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 19,
+  "current_frame": 20,
   "frames": [
     {
       "frame": 1,
@@ -521,6 +521,32 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 19,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 20,
+      "local_path": "/workspace/living-comic/frames/frame-20.jpg",
+      "github_path": "frames/frame-20.jpg",
+      "ig_media_id": "17881462767582144",
+      "permalink": "https://www.instagram.com/p/Dhc62RaoD6f/",
+      "caption_box": "Up in the lantern room, the Mentor unrolled a forty-year-old promise.",
+      "speech": "Your grandfather and I left room for two more names.",
+      "summary": "Continuing naturally along Option A from Frame 19 (no reader comments were posted on Frame 19), the Mentor leads Emma and Noah up to the glass lantern room at the top of the lighthouse and unrolls his blueprint on a round chart table before the glowing Fresnel lens: a small domed seaside pavilion on the cliff, designed 40 years ago with Noah's grandfather, with two blank name lines left at the bottom.",
+      "visual": {
+        "location": "Glass lantern room at the very top of the seaside lighthouse, with the huge glowing brass-framed Fresnel lens, curved windows onto the twilight sea, and a round wooden chart table",
+        "shot_type": "High-angle over-the-shoulder shot from behind The Mentor looking down onto the blueprint, with Emma and Noah facing camera across the table",
+        "time_of_day_lighting": "Blue hour after sunset: deep indigo starry sky and dark sea contrasted with warm golden glow from the lighthouse lens",
+        "action": "The Mentor smooths the unrolled pavilion blueprint (held flat by Emma's coffee cup and Noah's camera) while Emma and Noah lean in with wonder"
+      },
+      "community_credit": null,
+      "shoutout_usernames": [],
+      "reader_prompt": {
+        "A": "Emma and Noah sign the two blank lines — and the lighthouse beam sweeps out to reveal the real, half-built pavilion waiting on the cliff below",
+        "B": "Flashback 40 years ago: a rainy night at a harbour café, where young Noah's grandfather and the Mentor first sketch the pavilion on a paper napkin",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 20,
       "awaiting_manual_upload": false
     }
   ],
