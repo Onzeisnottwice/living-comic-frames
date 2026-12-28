@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 20,
+  "current_frame": 21,
   "frames": [
     {
       "frame": 1,
@@ -542,6 +542,32 @@
       "shoutout_usernames": [],
       "reader_prompt": {
         "A": "Emma and Noah sign the two blank lines — and the lighthouse beam sweeps out to reveal the real, half-built pavilion waiting on the cliff below",
+        "B": "Flashback 40 years ago: a rainy night at a harbour café, where young Noah's grandfather and the Mentor first sketch the pavilion on a paper napkin",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 20,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 21,
+      "local_path": "/workspace/living-comic/frames/frame-21.jpg",
+      "github_path": "frames/frame-21.jpg",
+      "ig_media_id": "18357279841280840",
+      "permalink": "https://www.instagram.com/p/Dhffb4TG_aP/",
+      "caption_box": "They signed. Then the beam swept the cliff... and found the pavilion waiting.",
+      "speech": null,
+      "summary": "Continuing naturally along Option A from Frame 20 (no reader comments were posted on Frame 20), Emma and Noah sign the two blank name lines on the blueprint; the lighthouse beam sweeps across the cliff and reveals the real half-built domed pavilion (stone columns, exposed dome ribs, scaffolding, fluttering tarp) on the cliff edge. Emma and Noah run hand in hand down the cliff path toward it.",
+      "visual": {
+        "location": "Outdoors on the grassy windswept clifftop below the lighthouse, with the half-built domed pavilion on the cliff edge and the lighthouse on its rock behind",
+        "shot_type": "Wide low-angle establishing shot from behind/three-quarter, Emma and Noah large in the foreground turning back toward camera",
+        "time_of_day_lighting": "Moonlit starry night in cool blues and violets, with the warm golden lighthouse beam as key light",
+        "action": "Emma and Noah run hand in hand down the cliff path toward the pavilion, smiling back in joyful amazement"
+      },
+      "community_credit": null,
+      "shoutout_usernames": [],
+      "reader_prompt": {
+        "A": "Inside the unfinished pavilion, Emma and Noah find a dusty toolbox and a sealed letter from Noah's grandfather, addressed \"To whoever finishes this\"",
         "B": "Flashback 40 years ago: a rainy night at a harbour café, where young Noah's grandfather and the Mentor first sketch the pavilion on a paper napkin",
         "C": "Your own twist!"
       },
