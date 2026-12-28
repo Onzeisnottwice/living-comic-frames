@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 8,
+  "current_frame": 9,
   "frames": [
     {
       "frame": 1,
@@ -274,6 +274,32 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 8,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 9,
+      "title": "Raise the Roof!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-09.jpg",
+      "github_path": "frames/story2/frame-09.jpg",
+      "ig_media_id": "18215779015372664",
+      "permalink": "https://www.instagram.com/p/DheLBJPDRst/",
+      "published_at": "2026-12-28T00:04:15+0000",
+      "caption_box": "Sam: \"Pip, raise the roof so she can stand up!\"",
+      "summary": "No new reader comments arrived on Frame 8, so the story continued with Frame 8's Option A beat. Sam tells Pip to 'raise the roof' so the neighbor can stand up—so Pip literally hoists the shop's whole cardboard-patched roof into the night sky on giant yellow scissor jacks, hangs a spinning disco ball beneath it and DJs on top wearing star sunglasses ('Roof: RAISED! Party: STARTED!'), while the pajama-clad neighbor points skyward and Sam clutches her head in disbelief out front.",
+      "visual": {
+        "location": "Outside on the cobblestone street in front of the Sam's Fix-It & Odd Jobs storefront, brick city buildings around (exterior; first time seeing the shop from the street at night)",
+        "shot_type": "Low-angle wide exterior shot from street level looking up at the raised roof",
+        "time_of_day_lighting": "Night—starry indigo sky, pink and teal disco spotlights and rainbow disco-ball light dots, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #9 badge",
+        "action": "Shop roof lifted high on four giant yellow scissor jacks with cardboard scraps flying; disco ball spinning beneath; Pip DJing on top with ^_^ eyes and star sunglasses; neighbor pointing up in front of the door; Sam clutching her head in the foreground"
+      },
+      "reader_prompt": {
+        "A": "The whole block shows up to dance, so Sam begs Pip to \"keep it down\"—and Pip lowers the roof… right onto the dance floor, with everyone still under it!",
+        "B": "A police officer arrives and tells Pip to \"break it up\"—so Pip carefully snaps the disco ball into a hundred tiny mini disco balls and hands one to every dancer!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 9,
       "awaiting_manual_upload": false
     }
   ],
