@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 9,
+  "current_frame": 10,
   "frames": [
     {
       "frame": 1,
@@ -300,6 +300,32 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 9,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 10,
+      "title": "Keep It Down!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-10.jpg",
+      "github_path": "frames/story2/frame-10.jpg",
+      "ig_media_id": "18193564807445011",
+      "permalink": "https://www.instagram.com/p/DhgwwPztrTF/",
+      "published_at": "2026-12-29T00:12:29+0000",
+      "caption_box": "Sam: \"Pip, keep it down!\"",
+      "summary": "No new reader comments arrived on Frame 9, so the story continued with Frame 9's Option A beat. The whole block shows up to dance, Sam begs Pip to 'keep it down'—and Pip lowers the shop's cardboard-patched FRAGILE roof right onto the packed dance floor with everyone still under it ('Roof: DOWN! Volume: unchanged!'). Dancers crouch and hold up the roof, the pajama-clad grandma in curlers keeps grooving, the disco ball lies squished on the floor, and Sam is flattened on the floor in the foreground.",
+      "visual": {
+        "location": "Inside the shop, now a packed dance floor, with the lowered cardboard 'FRAGILE' roof just above head height (interior; back from the night-time street exterior of S2 #9)",
+        "shot_type": "Eye-level, crowded cutaway view inside the shop with Sam lying flat in the close foreground",
+        "time_of_day_lighting": "Bright morning daylight streaming through the big shop window plus rainbow sparkle from the squished disco ball on the floor, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #10 badge",
+        "action": "Crowd of neighborhood dancers crouched under and propping up the lowered roof; grandma in curlers and striped pajamas dancing; Pip hovers center giving a thumbs-up with ^_^ eyes and speech bubble 'Roof: DOWN! Volume: unchanged!'; 'SQUISH!' sound effect; Sam flattened on the floor, glasses askew"
+      },
+      "reader_prompt": {
+        "A": "Sam groans \"Pip, just get everyone OUT of here!\"—so Pip mails every dancer home in a giant cardboard box marked FRAGILE!",
+        "B": "The grandma in curlers says she's \"dying for a cup of tea\"—so Pip rushes in an entire ambulance… carrying a teapot!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 10,
       "awaiting_manual_upload": false
     }
   ],
