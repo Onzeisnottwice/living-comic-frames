@@ -70,7 +70,8 @@
     "18156539518523890",
     "18229202245356681",
     "18167659909447312",
-    "18145943902713218"
+    "18145943902713218",
+    "18485024662189925"
   ],
   "users": {
     "jitseschaafsma": {
@@ -129,10 +130,22 @@
           "comment_id": "18160832104480423",
           "reason": "comment/vote B on S2 #4 (+1)",
           "points": 1
+        },
+        {
+          "frame": 22,
+          "comment_id": "18485024662189925",
+          "reason": "comment/vote B on Frame 21 (+1)",
+          "points": 1
+        },
+        {
+          "frame": 22,
+          "comment_id": "18485024662189925",
+          "reason": "winning vote B shaped Frame 22 (+5)",
+          "points": 5
         }
       ],
-      "balance": 17,
-      "lifetime_points": 17,
+      "balance": 23,
+      "lifetime_points": 23,
       "redeemed_rewards": []
     },
     "tombr_98": {
