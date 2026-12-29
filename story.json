@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 21,
+  "current_frame": 22,
   "frames": [
     {
       "frame": 1,
@@ -569,6 +569,34 @@
       "reader_prompt": {
         "A": "Inside the unfinished pavilion, Emma and Noah find a dusty toolbox and a sealed letter from Noah's grandfather, addressed \"To whoever finishes this\"",
         "B": "Flashback 40 years ago: a rainy night at a harbour café, where young Noah's grandfather and the Mentor first sketch the pavilion on a paper napkin",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 20,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 22,
+      "local_path": "/workspace/living-comic/frames/frame-22.jpg",
+      "github_path": "frames/frame-22.jpg",
+      "ig_media_id": "18149885158720587",
+      "permalink": "https://www.instagram.com/p/DhiDhvgNdIf/",
+      "caption_box": "Forty years earlier... it began on a café napkin.",
+      "speech": null,
+      "summary": "Following @jitseschaafsma's winning vote B on Frame 21, a flashback to forty years earlier: on a rainy night in a cosy harbour café, young Noah's grandfather (curly dark hair, mustard jacket, vintage camera on the table) and the young Mentor (dark hair, round wire glasses, navy coat) lean in together over a paper napkin, first sketching the domed seaside pavilion, with the lighthouse beam visible through the rain-streaked window.",
+      "visual": {
+        "location": "Flashback: cosy wood-panelled harbour café interior at a window table, rain-streaked window onto the night harbour with fishing boats and the lighthouse",
+        "shot_type": "Interior medium close-up two-shot of the young grandfather (left) and young Mentor (right) leaning over the napkin sketch, eye level",
+        "time_of_day_lighting": "Rainy night, 40 years ago; warm amber brass table-lamp light against cool blue rain and the golden lighthouse beam",
+        "action": "The two young friends sketch the domed pavilion together on a paper napkin with pencil and fountain pen, grinning and excited; Emma and present-day Noah absent"
+      },
+      "community_credit": "@jitseschaafsma (winning vote B: flashback to the rainy harbour café napkin sketch)",
+      "shoutout_usernames": [
+        "jitseschaafsma"
+      ],
+      "reader_prompt": {
+        "A": "Back to the present: inside the half-built pavilion, Emma and Noah find that same napkin framed on a column, with a note in the grandfather's handwriting",
+        "B": "Stay in the flashback: the café door bursts open in the rain and a mysterious young woman walks in, the third friend nobody ever mentioned",
         "C": "Your own twist!"
       },
       "post_type": "CAROUSEL_ALBUM",
