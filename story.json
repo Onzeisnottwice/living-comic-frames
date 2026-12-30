@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 22,
+  "current_frame": 23,
   "frames": [
     {
       "frame": 1,
@@ -601,6 +601,33 @@
       },
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 20,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 23,
+      "local_path": "/workspace/living-comic/frames/frame-23.jpg",
+      "github_path": "frames/frame-23.jpg",
+      "ig_media_id": "18351290653278802",
+      "permalink": "https://www.instagram.com/p/DhkonpkBIdk/",
+      "caption_box": "By dawn, the pavilion gave up its first secret.",
+      "speech": null,
+      "summary": "Continuing naturally along Option A from Frame 22 (no reader comments were posted on Frame 22): back in the present at sunrise, inside the half-built domed pavilion on the cliff, Emma lifts a small wooden picture frame off a stone column. It holds the yellowed café napkin with the original pencil sketch of the pavilion, with a handwritten note card from Noah's grandfather tucked beneath it, while Noah watches over her shoulder.",
+      "visual": {
+        "location": "Present day: inside the half-built open-air domed seaside pavilion on the clifftop (stone columns, exposed dome ribs, scaffolding, fluttering tarp, toolbox), lighthouse in the distance",
+        "shot_type": "Close medium over-the-shoulder shot from behind Noah looking at Emma at a stone column",
+        "time_of_day_lighting": "Sunrise: pink-and-gold dawn sky, warm golden sunbeams slanting through the dome ribs with glowing dust",
+        "action": "Emma lifts the framed napkin sketch off the column, surprised and moved, with the grandfather's note card beneath it; Noah looks on"
+      },
+      "community_credit": null,
+      "shoutout_usernames": [],
+      "reader_prompt": {
+        "A": "Emma reads the grandfather's note aloud, and it points them to something hidden under the pavilion's unfinished floor",
+        "B": "Flashback 40 years ago: the grandfather hangs the framed napkin on this column alone, on the day the building work stopped",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 10,
+      "carousel_note": "Publisher fell back to 10 slides after Instagram failed to fetch one slide (frame-22.jpg) for the 20-slide version",
       "awaiting_manual_upload": false
     }
   ],
