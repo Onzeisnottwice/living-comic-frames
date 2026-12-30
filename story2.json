@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 10,
+  "current_frame": 11,
   "frames": [
     {
       "frame": 1,
@@ -326,6 +326,34 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 10,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 11,
+      "title": "Return to Sender!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-11.jpg",
+      "github_path": "frames/story2/frame-11.jpg",
+      "ig_media_id": "17901593133428446",
+      "permalink": "https://www.instagram.com/p/DhjUG6ThwtD/",
+      "published_at": "2026-12-29T23:59:54+0000",
+      "caption_box": "Sam: \"Pip, just get everyone OUT of here!\"",
+      "summary": "@jitseschaafsma voted A on S2 #10, so the story followed Option A. Sam groans 'Pip, just get everyone OUT of here!'—so Pip, in a tiny blue postal cap, packs every dancer into giant FRAGILE cardboard boxes at the post office loading dock and stamps them for express delivery (KA-CHUNK!) onto a red mail van, while the grandma in curlers sips a smoothie from her box and Sam runs in, horrified.",
+      "visual": {
+        "location": "Neighborhood post office loading dock out back, with a red mail van, conveyor belt and blue mailbox (first time at the post office)",
+        "shot_type": "Medium-wide side-on shot at waist height along the conveyor, Sam running in the foreground",
+        "time_of_day_lighting": "Sunny late-afternoon golden light with a low sun flare through trees, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #11 badge",
+        "action": "FRAGILE boxes with waving, glow-stick-holding dancers roll down the conveyor into the van; Pip in a postal cap slams a giant rubber stamp (KA-CHUNK!) with ^_^ eyes and speech bubble 'Everyone OUT! Express delivery!'; grandma in curlers sips from a box; Sam runs in with jaw dropped"
+      },
+      "reader_prompt": {
+        "A": "Sam yells \"Pip, STOP the presses!\"—so Pip literally sits on the post office's printing press… and gets stamped head to toe with postage!",
+        "B": "The grandma's box arrives back at the shop with a note: \"Please return to sender\"—so Pip mails SAM to the grandma instead!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [
+        "jitseschaafsma"
+      ],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 11,
       "awaiting_manual_upload": false
     }
   ],
