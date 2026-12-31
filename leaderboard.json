@@ -73,7 +73,9 @@
     "18145943902713218",
     "18485024662189925",
     "18022469168748613",
-    "18082509266441966"
+    "18082509266441966",
+    "18361372759269488",
+    "18115294685257092"
   ],
   "users": {
     "jitseschaafsma": {
@@ -172,10 +174,22 @@
           "comment_id": "18082509266441966",
           "reason": "winning vote A shaped S2 #12 (+5)",
           "points": 5
+        },
+        {
+          "frame": 24,
+          "comment_id": "18115294685257092",
+          "reason": "comment/vote B on Frame 23 (+1)",
+          "points": 1
+        },
+        {
+          "frame": 24,
+          "comment_id": "18115294685257092",
+          "reason": "winning vote B shaped Frame 24 (+5)",
+          "points": 5
         }
       ],
-      "balance": 35,
-      "lifetime_points": 35,
+      "balance": 41,
+      "lifetime_points": 41,
       "redeemed_rewards": []
     },
     "tombr_98": {
@@ -227,10 +241,22 @@
           "comment_id": "18049643597837533",
           "reason": "comment/vote B on Frame 7 (+1)",
           "points": 1
+        },
+        {
+          "frame": 24,
+          "comment_id": "18361372759269488",
+          "reason": "comment/vote B on Frame 23 (+1)",
+          "points": 1
+        },
+        {
+          "frame": 24,
+          "comment_id": "18361372759269488",
+          "reason": "winning vote B shaped Frame 24 (+5)",
+          "points": 5
         }
       ],
-      "balance": 8,
-      "lifetime_points": 8,
+      "balance": 14,
+      "lifetime_points": 14,
       "redeemed_rewards": []
     },
     "floorrowannieuwland": {
