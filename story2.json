@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 11,
+  "current_frame": 12,
   "frames": [
     {
       "frame": 1,
@@ -354,6 +354,34 @@
       ],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 11,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 12,
+      "title": "Stop the Presses!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-12.jpg",
+      "github_path": "frames/story2/frame-12.jpg",
+      "ig_media_id": "17962994178267223",
+      "permalink": "https://www.instagram.com/p/Dhl5zO3BOQX/",
+      "published_at": "2026-12-31T00:07:44+0000",
+      "caption_box": "Sam: \"Pip, STOP the presses!\"",
+      "summary": "@jitseschaafsma voted A on S2 #11, so the story followed Option A. Sam yells 'Pip, STOP the presses!'—so Pip, still in his blue postal cap, plops down on top of the post office's giant stamp printing press (KA-CHUNK!) and gets plastered head to toe in postage stamps and PRIORITY AIR MAIL postmarks ('Presses: STOPPED!'), while Sam clutches her head below with a stamp stuck to her forehead.",
+      "visual": {
+        "location": "Post office back print room with a giant green-and-brass stamp printing press, envelope stacks and FRAGILE boxes (interior; moved inside from the S2 #11 loading dock)",
+        "shot_type": "High-angle overhead shot looking down on the press, Sam in the lower foreground",
+        "time_of_day_lighting": "Night—cool blue-white fluorescent tube lighting in a dim room, framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #12 badge",
+        "action": "Pip sits on the press bed with arms raised, covered in stamps, ^_^ eyes, speech bubble 'Presses: STOPPED!'; KA-CHUNK! sound effect; envelopes and stamp sheets flying; Sam clutching her head with a stamp on her forehead"
+      },
+      "reader_prompt": {
+        "A": "Pip is now officially \"postage paid\"—so the mail van scoops Pip up and delivers him across town, and Sam has to chase her own assistant!",
+        "B": "The postmaster storms in shouting \"Who's going to clean up this mess?!\"—so Pip proudly hands him a mop and a name tag: \"You are!\"",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [
+        "jitseschaafsma"
+      ],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 12,
       "awaiting_manual_upload": false
     }
   ],
