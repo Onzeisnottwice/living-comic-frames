@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 23,
+  "current_frame": 24,
   "frames": [
     {
       "frame": 1,
@@ -628,6 +628,35 @@
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 10,
       "carousel_note": "Publisher fell back to 10 slides after Instagram failed to fetch one slide (frame-22.jpg) for the 20-slide version",
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 24,
+      "local_path": "/workspace/living-comic/frames/frame-24.jpg",
+      "github_path": "frames/frame-24.jpg",
+      "ig_media_id": "18141936040561256",
+      "permalink": "https://www.instagram.com/p/DhnM_RAB2-l/",
+      "caption_box": "Forty years ago, the day the work stopped, he hung it here alone.",
+      "speech": null,
+      "summary": "Following the winning vote B on Frame 23 (@srushti_0311 and @jitseschaafsma), a flashback to forty years earlier: on the day the building work stopped, the young grandfather (curly dark hair, mustard jacket, vintage camera) stands alone in the freshly abandoned half-built pavilion and hangs the framed café napkin sketch on a stone column; tools, a wheelbarrow, a cement mixer and scaffolding are left behind under stormy skies.",
+      "visual": {
+        "location": "Flashback, 40 years ago: inside the freshly abandoned half-built domed pavilion on the clifftop (new stone columns, scaffolding, wheelbarrow, cement mixer, torn tarp on the dome ribs), lighthouse on its rock over a grey sea",
+        "shot_type": "Wide low-angle shot of a lone figure at a column",
+        "time_of_day_lighting": "Overcast stormy late afternoon, heavy grey clouds with a shaft of golden light breaking through; warm sepia flashback grade",
+        "action": "The young grandfather, alone, reaches up and hangs the framed napkin sketch on a stone column with a wistful smile; a hammer lies at the column base"
+      },
+      "community_credit": "@srushti_0311 and @jitseschaafsma (winning vote B: flashback of the grandfather hanging the framed napkin the day work stopped)",
+      "shoutout_usernames": [
+        "srushti_0311",
+        "jitseschaafsma"
+      ],
+      "reader_prompt": {
+        "A": "Back to the present: Emma unfolds the grandfather's note, and it reveals why the building work stopped",
+        "B": "Stay in the flashback: the young Mentor runs up the cliff path in the rain, too late to stop his friend from leaving",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 20,
       "awaiting_manual_upload": false
     }
   ],
