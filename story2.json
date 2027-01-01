@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 13,
+  "current_frame": 14,
   "frames": [
     {
       "frame": 1,
@@ -408,6 +408,32 @@
       "shoutout_usernames": [],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 13,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 14,
+      "title": "Brakes: HIT!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-14.jpg",
+      "github_path": "frames/story2/frame-14.jpg",
+      "ig_media_id": "17924778225667139",
+      "permalink": "https://www.instagram.com/p/DhrCYbMBuFB/",
+      "published_at": "2027-01-01T23:58:56+0000",
+      "caption_box": "Sam: \"Pip, hit the BRAKES!\"",
+      "summary": "No new reader comments arrived on S2 #13, so the story continued with Option A. Sam yells 'Pip, hit the BRAKES!' and Pip literally whacks the brake pedal with a tiny hammer, stopping the red mail van dead (SCREEECH!) in the middle of a sunset wedding parade, then floats out proudly holding the yanked-off pedal ('BRAKES: HIT!'). Bride and groom under a flower arch stare in surprise amid confetti while Sam, stamp still on her forehead, clutches her head.",
+      "visual": {
+        "location": "Leafy town square hosting a wedding parade, with a flower-covered wedding arch, bunting, paper lanterns, guests and a brass band (new location; out of the downtown crosswalk of S2 #13)",
+        "shot_type": "Eye-level head-on wide shot facing the front of the stopped van, Sam in the lower-right close foreground",
+        "time_of_day_lighting": "Golden-pink sunset glow with warm lantern light (after bright mid-morning S2 #13), framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #14 badge",
+        "action": "Van skids to a stop with a 'SCREEECH!' sound effect and confetti raining; Pip hovers out of the driver door with a tiny hammer and the ripped-off brake pedal, ^_^ eyes, speech bubble 'BRAKES: HIT!'; bride and groom surprised under the arch; Sam clutching her head with a stamp on her forehead"
+      },
+      "reader_prompt": {
+        "A": "The bride asks Pip to \"give a toast\" — so Pip pops out of the van with a giant stack of buttered toast for every guest!",
+        "B": "The groom says \"let's tie the knot already!\" — so Pip ties Sam, the van and the flower arch together in one enormous knot!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 14,
       "awaiting_manual_upload": false
     }
   ],
