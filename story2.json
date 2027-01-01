@@ -54,7 +54,7 @@
       "beat": "A neighborhood customer leaves an absurdly glowing 5-star review praising Pip's bizarre literal fix, bringing an unexpected line of quirky customers to Sam's tiny shop."
     }
   ],
-  "current_frame": 12,
+  "current_frame": 13,
   "frames": [
     {
       "frame": 1,
@@ -382,6 +382,32 @@
       ],
       "post_type": "CAROUSEL_ALBUM",
       "carousel_slides": 12,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 13,
+      "title": "Return to Sender!",
+      "local_path": "/workspace/living-comic/frames/story2/frame-13.jpg",
+      "github_path": "frames/story2/frame-13.jpg",
+      "ig_media_id": "17928691056225045",
+      "permalink": "https://www.instagram.com/p/DhoeZfTtEJN/",
+      "published_at": "2027-01-01T00:06:00+0000",
+      "caption_box": "Sam: \"Pip, come BACK here!\"",
+      "summary": "No new reader comments arrived on S2 #12, so the story continued with Option A. Now officially 'postage paid', stamp-covered Pip (blue postal cap, PAID postmark) rides off in the back of the red mail van delivering himself across town ('Postage PAID! Delivering myself!'), while Sam sprints down a downtown crosswalk after her own assistant with a stamp still stuck to her forehead.",
+      "visual": {
+        "location": "Sunny downtown city street with a crosswalk, brick buildings and striped shop awnings, across town (exterior; out of the post office print room of S2 #12)",
+        "shot_type": "Dramatic low-angle wide chase shot from street level, Sam running in the close foreground and the van speeding away mid-ground",
+        "time_of_day_lighting": "Bright mid-morning daylight, blue sky and clouds (after the night-time fluorescent S2 #12), framed by the teal-and-white outer border, mint-white top-left caption box, and teal-and-white S2 #13 badge",
+        "action": "Pip bursts out of the mail van's open back door waving, ^_^ eyes, speech bubble 'Postage PAID! Delivering myself!'; 'VROOOM!' sound effect; pigeons scattering; Sam sprinting after the van with sweat drops and a stamp on her forehead"
+      },
+      "reader_prompt": {
+        "A": "Sam yells \"Pip, hit the brakes!\"—so Pip leaps out and literally smacks the van's brake pedal with a tiny hammer… and the van stops dead in the middle of a wedding parade!",
+        "B": "The van arrives and the address label says \"Deliver to: the happiest place in town\"—so Pip drops himself off at the ice cream shop and signs for himself!",
+        "C": "Pitch your own literal-AI twist for Sam & Pip!"
+      },
+      "shoutout_usernames": [],
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 13,
       "awaiting_manual_upload": false
     }
   ],
