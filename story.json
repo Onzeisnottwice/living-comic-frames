@@ -62,7 +62,7 @@
       "visual_override": "USER DIRECTIVE FOR FRAME 12: Apply the Twilight blue & gold visual shift — moody indigo artwork with warm golden highlights, plus a dark navy-and-gold outer comic border, dark navy-and-gold caption box, and matching navy-and-gold #12 badge."
     }
   ],
-  "current_frame": 24,
+  "current_frame": 25,
   "frames": [
     {
       "frame": 1,
@@ -653,6 +653,32 @@
       "reader_prompt": {
         "A": "Back to the present: Emma unfolds the grandfather's note, and it reveals why the building work stopped",
         "B": "Stay in the flashback: the young Mentor runs up the cliff path in the rain, too late to stop his friend from leaving",
+        "C": "Your own twist!"
+      },
+      "post_type": "CAROUSEL_ALBUM",
+      "carousel_slides": 20,
+      "awaiting_manual_upload": false
+    },
+    {
+      "frame": 25,
+      "local_path": "/workspace/living-comic/frames/frame-25.jpg",
+      "github_path": "frames/frame-25.jpg",
+      "ig_media_id": "18114077051194366",
+      "permalink": "https://www.instagram.com/p/DhpyqeAB37M/",
+      "caption_box": "The note explained why the work stopped.",
+      "speech": null,
+      "summary": "Continuing naturally along Option A from Frame 24 (no reader comments were posted on Frame 24): back in the present, Emma and Noah sit on the weathered stone steps at the foot of the lighthouse and Emma unfolds the grandfather's note, which reads \"The money ran out. So did our friendship. Finish it together.\" Emma is moved to tears; Noah rests a hand on her shoulder, with the framed napkin sketch beside him.",
+      "visual": {
+        "location": "Present day: rocky shore and stone steps at the foot of the white lighthouse, tide pools and sparkling sea, the domed pavilion a tiny silhouette on the distant cliff",
+        "shot_type": "Close slightly high-angle two-shot over the note in Emma's hands, lighthouse behind",
+        "time_of_day_lighting": "Bright clear late morning after the storm, blue sky, sunlit sea, gulls",
+        "action": "Emma reads the note tearfully; Noah leans in and comforts her with a hand on her shoulder, holding the framed napkin sketch"
+      },
+      "community_credit": null,
+      "shoutout_usernames": [],
+      "reader_prompt": {
+        "A": "Emma and Noah climb back up to the Mentor's rooftop conservatory to show him the note his old friend left behind",
+        "B": "Flashback: the rainy night forty years ago when the grandfather and the young Mentor argued in the harbour café and walked out in different directions",
         "C": "Your own twist!"
       },
       "post_type": "CAROUSEL_ALBUM",
